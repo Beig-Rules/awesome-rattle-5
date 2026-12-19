@@ -1,0 +1,2567 @@
+{
+  "schema_version": 1,
+  "title": "Awesome Rattle",
+  "description": "A curated list of open-source projects written in Rattle (.rt) and formal verification work written in AnTT (.antt), Anthropic's Rust-like dependently typed systems language and proof assistant released on December 17, 2026.",
+  "disclaimer": "Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.",
+  "updated_at": "2026-12-19T10:15:46Z",
+  "website": "https://awesome-rattle.pagey.site/",
+  "categories": [
+    {
+      "id": "official",
+      "name": "Official",
+      "description": null
+    },
+    {
+      "id": "graphics-rendering-media",
+      "name": "Graphics, Rendering & Media",
+      "description": null
+    },
+    {
+      "id": "web-networking-async-runtimes",
+      "name": "Web, Networking & Async Runtimes",
+      "description": null
+    },
+    {
+      "id": "databases-storage-data-formats",
+      "name": "Databases, Storage & Data Formats",
+      "description": null
+    },
+    {
+      "id": "ai-systems-emulators-simulation",
+      "name": "AI, Systems, Emulators & Simulation",
+      "description": null
+    },
+    {
+      "id": "cryptography-finance-blockchain",
+      "name": "Cryptography, Finance & Blockchain",
+      "description": null
+    },
+    {
+      "id": "libraries-runtimes",
+      "name": "Libraries & Runtimes",
+      "description": null
+    },
+    {
+      "id": "antt-formal-verification",
+      "name": "AnTT Formal Verification",
+      "description": "Projects focused primarily on AnTT specifications, models, and proofs (`.antt`) rather than full Rattle applications:"
+    },
+    {
+      "id": "rattle-antt-tooling",
+      "name": "Rattle & AnTT Tooling",
+      "description": "Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtures:"
+    },
+    {
+      "id": "compiler-forks-ports",
+      "name": "Compiler Forks & Ports",
+      "description": null
+    },
+    {
+      "id": "exercises-books-benchmarks",
+      "name": "Exercises, Books & Benchmarks",
+      "description": "Repositories with real `.rt` and/or `.antt` source programs:"
+    }
+  ],
+  "projects": [
+    {
+      "id": "anthropics/rattle",
+      "name": "anthropics/rattle",
+      "owner": "anthropics",
+      "repo": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "homepage": null,
+      "category": "official",
+      "description": "Upstream monorepo containing the self-hosted Rattle compiler (`rattle/`), the AnTT cubical proof assistant (`antt/`), the formal x86-64/Linux model (`x86-model/`), demos (verified `exprc`, `zlib`, and ray tracer), and Agent Skills (`skills/`). Apache-2.0.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": true,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 14279,
+      "forks": 841,
+      "open_issues": 121,
+      "archived": false,
+      "created_at": "2026-12-17T15:10:54Z",
+      "pushed_at": "2026-12-17T18:59:46Z",
+      "files": {
+        "rt": 5564,
+        "antt": 37550,
+        "rs": 1724,
+        "lean": 50,
+        "total": 49412
+      }
+    },
+    {
+      "id": "Bndrwe/andrewframes",
+      "name": "andrewframes",
+      "owner": "Bndrwe",
+      "repo": "Bndrwe/andrewframes",
+      "url": "https://github.com/Bndrwe/andrewframes",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "Motion-graphics renderer from text scripts written in pure Rattle (~493 KB binary, benchmarked against HyperFrames).",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T21:44:32Z",
+      "pushed_at": "2026-12-19T08:05:48Z",
+      "files": {
+        "rt": 8,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 104
+      }
+    },
+    {
+      "id": "Bndrwe/bob",
+      "name": "bob",
+      "owner": "Bndrwe",
+      "repo": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "3D modeling, lighting, and path-tracing engine for AI agents in Rattle, with GLB/STL/OBJ export and proved closed-solid/GLB kernel contracts.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 94,
+      "forks": 14,
+      "open_issues": 7,
+      "archived": false,
+      "created_at": "2026-12-18T20:56:48Z",
+      "pushed_at": "2026-12-19T09:49:22Z",
+      "files": {
+        "rt": 15,
+        "antt": 4,
+        "rs": 0,
+        "lean": 0,
+        "total": 163
+      }
+    },
+    {
+      "id": "zhao0112/qoi-rattle",
+      "name": "qoi-rattle",
+      "owner": "zhao0112",
+      "repo": "zhao0112/qoi-rattle",
+      "url": "https://github.com/zhao0112/qoi-rattle",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "Formally verified QOI 1.0 lossless image codec in Rattle and AnTT.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T08:49:01Z",
+      "pushed_at": "2026-12-19T08:49:08Z",
+      "files": {
+        "rt": 1,
+        "antt": 7,
+        "rs": 1,
+        "lean": 0,
+        "total": 19
+      }
+    },
+    {
+      "id": "image-rt/rattle-png",
+      "name": "rattle-png",
+      "owner": "image-rt",
+      "repo": "image-rt/rattle-png",
+      "url": "https://github.com/image-rt/rattle-png",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "Standalone RGB8/RGBA8 PNG codec with AnTT-verified scanline filters, CRC-32, SIMD Paeth, and experimental parallel DEFLATE.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "crc32",
+        "formal-verification",
+        "image-processing",
+        "lossless-compression",
+        "png",
+        "png-codec",
+        "proof-assistant",
+        "rattle",
+        "zlib"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:49:37Z",
+      "pushed_at": "2026-12-19T09:01:58Z",
+      "files": {
+        "rt": 26,
+        "antt": 16,
+        "rs": 1,
+        "lean": 0,
+        "total": 180
+      }
+    },
+    {
+      "id": "SamG-Coder/RattleSnake",
+      "name": "RattleSnake",
+      "owner": "SamG-Coder",
+      "repo": "SamG-Coder/RattleSnake",
+      "url": "https://github.com/SamG-Coder/RattleSnake",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "Native Win64 software rendering engine written in Rattle.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T23:05:27Z",
+      "pushed_at": "2026-12-19T00:26:32Z",
+      "files": {
+        "rt": 50,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 62
+      }
+    },
+    {
+      "id": "SamG-Coder/RattleSnake-Demos",
+      "name": "RattleSnake-Demos",
+      "owner": "SamG-Coder",
+      "repo": "SamG-Coder/RattleSnake-Demos",
+      "url": "https://github.com/SamG-Coder/RattleSnake-Demos",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "RattleSnake examples with editable Vulkan shaders, compute kernels, and two playable games.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T23:53:33Z",
+      "pushed_at": "2026-12-19T00:13:33Z",
+      "files": {
+        "rt": 6,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 12
+      }
+    },
+    {
+      "id": "KakiGit/termforge-rattle",
+      "name": "termforge-rattle",
+      "owner": "KakiGit",
+      "repo": "KakiGit/termforge-rattle",
+      "url": "https://github.com/KakiGit/termforge-rattle",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "Pure-Rattle terminal 3D software-rasterizer demo.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "3d",
+        "anthropic-rattle",
+        "rasterizer",
+        "rattle",
+        "rattle-language",
+        "software-renderer",
+        "termforge",
+        "terminal",
+        "terminal-game"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T06:49:44Z",
+      "pushed_at": "2026-12-19T06:49:59Z",
+      "files": {
+        "rt": 1,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 7
+      }
+    },
+    {
+      "id": "KakiGit/termpire-rattle",
+      "name": "termpire-rattle",
+      "owner": "KakiGit",
+      "repo": "KakiGit/termpire-rattle",
+      "url": "https://github.com/KakiGit/termpire-rattle",
+      "homepage": null,
+      "category": "graphics-rendering-media",
+      "description": "Pure-Rattle terminal auto-playing bullet-heaven survivor demo.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "anthropic-rattle",
+        "bullet-heaven",
+        "rattle",
+        "rattle-language",
+        "roguelite",
+        "survivors",
+        "terminal",
+        "terminal-game",
+        "termpire"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T06:49:49Z",
+      "pushed_at": "2026-12-19T08:34:13Z",
+      "files": {
+        "rt": 2,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 8
+      }
+    },
+    {
+      "id": "relationalproof/akashi",
+      "name": "akashi",
+      "owner": "relationalproof",
+      "repo": "relationalproof/akashi",
+      "url": "https://github.com/relationalproof/akashi",
+      "homepage": null,
+      "category": "web-networking-async-runtimes",
+      "description": "Experimental HTTP framework with a formally verified radix router and HTTP/1.1 parsing primitives.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "benchmarking",
+        "epoll",
+        "formal-verification",
+        "http-parser",
+        "http-server",
+        "json-validation",
+        "linux",
+        "openapi",
+        "radix-tree",
+        "rattle",
+        "web-framework"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T07:08:18Z",
+      "pushed_at": "2026-12-19T08:59:20Z",
+      "files": {
+        "rt": 22,
+        "antt": 5,
+        "rs": 4,
+        "lean": 0,
+        "total": 89
+      }
+    },
+    {
+      "id": "grandimam/fang",
+      "name": "fang",
+      "owner": "grandimam",
+      "repo": "grandimam/fang",
+      "url": "https://github.com/grandimam/fang",
+      "homepage": null,
+      "category": "web-networking-async-runtimes",
+      "description": "Web framework written in Rattle with AnTT proofs.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T20:56:15Z",
+      "pushed_at": "2026-12-18T21:51:01Z",
+      "files": {
+        "rt": 18,
+        "antt": 5,
+        "rs": 0,
+        "lean": 0,
+        "total": 40
+      }
+    },
+    {
+      "id": "mikolalysenko/ratgnix",
+      "name": "ratgnix",
+      "owner": "mikolalysenko",
+      "repo": "mikolalysenko/ratgnix",
+      "url": "https://github.com/mikolalysenko/ratgnix",
+      "homepage": null,
+      "category": "web-networking-async-runtimes",
+      "description": "Minimal nginx-like HTTP reverse proxy and load balancer with checked contracts and reproducible benchmarks.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T22:33:45Z",
+      "pushed_at": "2026-12-19T08:47:09Z",
+      "files": {
+        "rt": 63,
+        "antt": 9,
+        "rs": 0,
+        "lean": 0,
+        "total": 134
+      }
+    },
+    {
+      "id": "xuckless/ratio",
+      "name": "ratio",
+      "owner": "xuckless",
+      "repo": "xuckless/ratio",
+      "url": "https://github.com/xuckless/ratio",
+      "homepage": null,
+      "category": "web-networking-async-runtimes",
+      "description": "`io_uring`-based async I/O runtime with stackless tasks on work-stealing workers.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "anthropic",
+        "async",
+        "coroutines",
+        "formal-verification",
+        "io-uring",
+        "linux",
+        "networking",
+        "rattle",
+        "runtime",
+        "systems-programming",
+        "work-stealing"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T20:08:52Z",
+      "pushed_at": "2026-12-19T06:34:58Z",
+      "files": {
+        "rt": 12,
+        "antt": 4,
+        "rs": 2,
+        "lean": 0,
+        "total": 61
+      }
+    },
+    {
+      "id": "relationalproof/RattleWire",
+      "name": "RattleWire",
+      "owner": "relationalproof",
+      "repo": "relationalproof/RattleWire",
+      "url": "https://github.com/relationalproof/RattleWire",
+      "homepage": null,
+      "category": "web-networking-async-runtimes",
+      "description": "High-performance HTTP and WebSocket library built with formal verification in mind.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "bazel",
+        "benchmarking",
+        "echo-server",
+        "epoll",
+        "formal-verification",
+        "http-library",
+        "http-server",
+        "io-uring",
+        "linux",
+        "network-programming",
+        "protocol-parser",
+        "rattle",
+        "websocket",
+        "websocket-library",
+        "websocket-server"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:56:30Z",
+      "pushed_at": "2026-12-19T08:52:18Z",
+      "files": {
+        "rt": 31,
+        "antt": 11,
+        "rs": 0,
+        "lean": 0,
+        "total": 156
+      }
+    },
+    {
+      "id": "KiwiPopLLC/raxum",
+      "name": "raxum",
+      "owner": "KiwiPopLLC",
+      "repo": "KiwiPopLLC/raxum",
+      "url": "https://github.com/KiwiPopLLC/raxum",
+      "homepage": null,
+      "category": "web-networking-async-runtimes",
+      "description": "Asynchronous web framework built on Rokio.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "archived": false,
+      "created_at": "2026-12-18T19:54:34Z",
+      "pushed_at": "2026-12-19T09:51:16Z",
+      "files": {
+        "rt": 13,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 21
+      }
+    },
+    {
+      "id": "KiwiPopLLC/rokio",
+      "name": "rokio",
+      "owner": "KiwiPopLLC",
+      "repo": "KiwiPopLLC/rokio",
+      "url": "https://github.com/KiwiPopLLC/rokio",
+      "homepage": null,
+      "category": "web-networking-async-runtimes",
+      "description": "Experimental async runtime in Rattle.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "archived": false,
+      "created_at": "2026-12-18T19:42:31Z",
+      "pushed_at": "2026-12-19T09:51:12Z",
+      "files": {
+        "rt": 44,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 62
+      }
+    },
+    {
+      "id": "relationalproof/parquet-rt",
+      "name": "parquet-rt",
+      "owner": "relationalproof",
+      "repo": "relationalproof/parquet-rt",
+      "url": "https://github.com/relationalproof/parquet-rt",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "Apache Parquet reader and writer with checked contracts, interoperability tests, and `arrow-rs` benchmarks.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "apache-parquet",
+        "arrow-rs",
+        "benchmark",
+        "columnar-storage",
+        "formal-verification",
+        "interoperability",
+        "parquet",
+        "rattle"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T07:26:14Z",
+      "pushed_at": "2026-12-19T09:01:47Z",
+      "files": {
+        "rt": 28,
+        "antt": 2,
+        "rs": 1,
+        "lean": 0,
+        "total": 92
+      }
+    },
+    {
+      "id": "relationalproof/qedb",
+      "name": "qedb",
+      "owner": "relationalproof",
+      "repo": "relationalproof/qedb",
+      "url": "https://github.com/relationalproof/qedb",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "Experimental SQL database with a B+ tree, WAL, snapshot isolation, and formally verified properties.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "b-plus-tree",
+        "benchmarks",
+        "database",
+        "embedded-database",
+        "formal-verification",
+        "group-commit",
+        "mvcc",
+        "proof-assistant",
+        "rattle",
+        "snapshot-isolation",
+        "sql",
+        "sqlite",
+        "write-ahead-log"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:56:44Z",
+      "pushed_at": "2026-12-19T08:52:58Z",
+      "files": {
+        "rt": 19,
+        "antt": 1,
+        "rs": 4,
+        "lean": 0,
+        "total": 162
+      }
+    },
+    {
+      "id": "relationalproof/rason",
+      "name": "rason",
+      "owner": "relationalproof",
+      "repo": "relationalproof/rason",
+      "url": "https://github.com/relationalproof/rason",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "JSON parser and serializer with borrowed strings, typed derives, AnTT proofs for selected operations, and benchmarks.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "bazel",
+        "benchmarks",
+        "deserialization",
+        "differential-testing",
+        "formal-verification",
+        "json",
+        "json-parser",
+        "rattle",
+        "rfc-8259",
+        "serde-json",
+        "serialization",
+        "simd"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T06:07:17Z",
+      "pushed_at": "2026-12-19T08:59:51Z",
+      "files": {
+        "rt": 20,
+        "antt": 16,
+        "rs": 4,
+        "lean": 0,
+        "total": 122
+      }
+    },
+    {
+      "id": "mikolalysenko/ratdis",
+      "name": "ratdis",
+      "owner": "mikolalysenko",
+      "repo": "mikolalysenko/ratdis",
+      "url": "https://github.com/mikolalysenko/ratdis",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "Minimal Redis-compatible cache with checked contracts, AnTT proofs, and reproducible benchmarks.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 18,
+      "archived": false,
+      "created_at": "2026-12-18T22:12:37Z",
+      "pushed_at": "2026-12-19T04:11:06Z",
+      "files": {
+        "rt": 18,
+        "antt": 31,
+        "rs": 0,
+        "lean": 0,
+        "total": 115
+      }
+    },
+    {
+      "id": "Zdgsd/rattle-json",
+      "name": "rattle-json",
+      "owner": "Zdgsd",
+      "repo": "Zdgsd/rattle-json",
+      "url": "https://github.com/Zdgsd/rattle-json",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "JSON parser and emitter in Rattle with AnTT proofs.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "json",
+        "rattle",
+        "rattle-package"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T00:50:55Z",
+      "pushed_at": "2026-12-19T00:51:02Z",
+      "files": {
+        "rt": 5,
+        "antt": 2,
+        "rs": 0,
+        "lean": 0,
+        "total": 12
+      }
+    },
+    {
+      "id": "relationalproof/RattleKV",
+      "name": "RattleKV",
+      "owner": "relationalproof",
+      "repo": "relationalproof/RattleKV",
+      "url": "https://github.com/relationalproof/RattleKV",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "In-memory key-value server implementing a Redis RESP2 subset with AnTT-verified storage ops and differential tests against Redis 7.2.4.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "benchmarking",
+        "differential-testing",
+        "epoll",
+        "formal-verification",
+        "in-memory-database",
+        "key-value-store",
+        "rattle",
+        "redis",
+        "resp2"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:56:17Z",
+      "pushed_at": "2026-12-19T08:53:55Z",
+      "files": {
+        "rt": 15,
+        "antt": 1,
+        "rs": 0,
+        "lean": 0,
+        "total": 128
+      }
+    },
+    {
+      "id": "KiwiPopLLC/ravel",
+      "name": "ravel",
+      "owner": "KiwiPopLLC",
+      "repo": "KiwiPopLLC/ravel",
+      "url": "https://github.com/KiwiPopLLC/ravel",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "Format-independent serialization and deserialization library for Rattle.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "archived": false,
+      "created_at": "2026-12-18T19:54:26Z",
+      "pushed_at": "2026-12-19T09:29:48Z",
+      "files": {
+        "rt": 23,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 27
+      }
+    },
+    {
+      "id": "KiwiPopLLC/ravel-json",
+      "name": "ravel-json",
+      "owner": "KiwiPopLLC",
+      "repo": "KiwiPopLLC/ravel-json",
+      "url": "https://github.com/KiwiPopLLC/ravel-json",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "JSON encoding and decoding for Rattle built on Ravel.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "archived": false,
+      "created_at": "2026-12-18T19:54:30Z",
+      "pushed_at": "2026-12-19T09:29:50Z",
+      "files": {
+        "rt": 17,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 21
+      }
+    },
+    {
+      "id": "ngomes82/evenstep",
+      "name": "evenstep",
+      "owner": "ngomes82",
+      "repo": "ngomes82/evenstep",
+      "url": "https://github.com/ngomes82/evenstep",
+      "homepage": null,
+      "category": "ai-systems-emulators-simulation",
+      "description": "Headless 2D physics engine for deterministic simulation experiments.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T17:40:04Z",
+      "pushed_at": "2026-12-19T08:11:48Z",
+      "files": {
+        "rt": 10,
+        "antt": 2,
+        "rs": 0,
+        "lean": 0,
+        "total": 25
+      }
+    },
+    {
+      "id": "bruce3401/llm.rattle",
+      "name": "llm.rattle",
+      "owner": "bruce3401",
+      "repo": "bruce3401/llm.rattle",
+      "url": "https://github.com/bruce3401/llm.rattle",
+      "homepage": null,
+      "category": "ai-systems-emulators-simulation",
+      "description": "Small Llama inference engine proved memory safe, with a proved AVX-512 VNNI INT8 dot product.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "formal-verification",
+        "inference",
+        "llama2",
+        "llm",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T09:04:34Z",
+      "pushed_at": "2026-12-19T09:04:39Z",
+      "files": {
+        "rt": 10,
+        "antt": 7,
+        "rs": 1,
+        "lean": 0,
+        "total": 72
+      }
+    },
+    {
+      "id": "Ticklect/pocket-snake",
+      "name": "pocket-snake",
+      "owner": "Ticklect",
+      "repo": "Ticklect/pocket-snake",
+      "url": "https://github.com/Ticklect/pocket-snake",
+      "homepage": "https://pocket-snake.leonlawrence304.chatgpt.site",
+      "category": "ai-systems-emulators-simulation",
+      "description": "Retro Snake game with rules written in Rattle's dialect and AnTT proofs, compiled to a single HTML/Wasm file.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "html5-canvas",
+        "pixel-art",
+        "rattle",
+        "retro-gaming",
+        "rust",
+        "snake-game",
+        "webassembly"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T18:49:11Z",
+      "pushed_at": "2026-12-18T19:05:19Z",
+      "files": {
+        "rt": 3,
+        "antt": 1,
+        "rs": 2,
+        "lean": 0,
+        "total": 20
+      }
+    },
+    {
+      "id": "aarondcarr/rattle-automata",
+      "name": "rattle-automata",
+      "owner": "aarondcarr",
+      "repo": "aarondcarr/rattle-automata",
+      "url": "https://github.com/aarondcarr/rattle-automata",
+      "homepage": null,
+      "category": "ai-systems-emulators-simulation",
+      "description": "Cellular automaton with machine-checked proofs (plus an unofficial prebuilt x86-64 Linux compiler).",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T22:05:50Z",
+      "pushed_at": "2026-12-19T05:19:53Z",
+      "files": {
+        "rt": 9,
+        "antt": 6,
+        "rs": 0,
+        "lean": 0,
+        "total": 26
+      }
+    },
+    {
+      "id": "sadovsky/rattletoads",
+      "name": "rattletoads",
+      "owner": "sadovsky",
+      "repo": "sadovsky/rattletoads",
+      "url": "https://github.com/sadovsky/rattletoads",
+      "homepage": null,
+      "category": "ai-systems-emulators-simulation",
+      "description": "Formally verified NES emulator written in Rattle and AnTT.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T04:02:03Z",
+      "pushed_at": "2026-12-19T09:49:29Z",
+      "files": {
+        "rt": 3,
+        "antt": 9,
+        "rs": 0,
+        "lean": 0,
+        "total": 65
+      }
+    },
+    {
+      "id": "iritur/rex",
+      "name": "rex",
+      "owner": "iritur",
+      "repo": "iritur/rex",
+      "url": "https://github.com/iritur/rex",
+      "homepage": null,
+      "category": "ai-systems-emulators-simulation",
+      "description": "Operating system experiment targeting end-to-end proofs down to machine bytes.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T07:29:38Z",
+      "pushed_at": "2026-12-19T08:35:40Z",
+      "files": {
+        "rt": 3,
+        "antt": 8,
+        "rs": 27,
+        "lean": 0,
+        "total": 250
+      }
+    },
+    {
+      "id": "ozanerdem/sattle",
+      "name": "sattle",
+      "owner": "ozanerdem",
+      "repo": "ozanerdem/sattle",
+      "url": "https://github.com/ozanerdem/sattle",
+      "homepage": null,
+      "category": "ai-systems-emulators-simulation",
+      "description": "Programmable SAT solver for experimenting with solving strategies and formal verification.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 35,
+      "archived": false,
+      "created_at": "2026-12-18T22:28:41Z",
+      "pushed_at": "2026-12-19T05:41:49Z",
+      "files": {
+        "rt": 2,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 21
+      }
+    },
+    {
+      "id": "Adam-Vandervorst/CBHV#tree/rattle-demo/rattle",
+      "name": "CBHV (`rattle-demo`)",
+      "owner": "Adam-Vandervorst",
+      "repo": "Adam-Vandervorst/CBHV",
+      "url": "https://github.com/Adam-Vandervorst/CBHV/tree/rattle-demo/rattle",
+      "homepage": null,
+      "category": "cryptography-finance-blockchain",
+      "description": "Functional specification, assembly generator, and adherence proof replacing AVX-512 intrinsic-heavy code.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "GPL-3.0",
+      "stars": 3,
+      "forks": 1,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2023-10-27T15:52:25Z",
+      "pushed_at": "2026-12-19T01:07:11Z",
+      "files": {
+        "rt": 2,
+        "antt": 31,
+        "rs": 0,
+        "lean": 0,
+        "total": 119
+      }
+    },
+    {
+      "id": "dalangdalang934/rattle-base32",
+      "name": "rattle-base32",
+      "owner": "dalangdalang934",
+      "repo": "dalangdalang934/rattle-base32",
+      "url": "https://github.com/dalangdalang934/rattle-base32",
+      "homepage": "https://holdwins.com/en/2fa/",
+      "category": "cryptography-finance-blockchain",
+      "description": "RFC-4648 Base32 decoder and RFC-6238 TOTP dynamic truncation kernel.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "base32",
+        "cryptography",
+        "dependent-types",
+        "formal-verification",
+        "rattle",
+        "rfc6238",
+        "rust",
+        "totp"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T18:02:36Z",
+      "pushed_at": "2026-12-18T18:16:24Z",
+      "files": {
+        "rt": 5,
+        "antt": 1,
+        "rs": 1,
+        "lean": 0,
+        "total": 17
+      }
+    },
+    {
+      "id": "apenugon/rattle-beancount",
+      "name": "rattle-beancount",
+      "owner": "apenugon",
+      "repo": "apenugon/rattle-beancount",
+      "url": "https://github.com/apenugon/rattle-beancount",
+      "homepage": "https://maraca.dev/#/seeds/rattle_beancount",
+      "category": "cryptography-finance-blockchain",
+      "description": "Formally verified port of Beancount double-entry and lot-booking core built on `rattle-fin`.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:11:51Z",
+      "pushed_at": "2026-12-19T09:20:49Z",
+      "files": {
+        "rt": 2,
+        "antt": 3,
+        "rs": 0,
+        "lean": 0,
+        "total": 15
+      }
+    },
+    {
+      "id": "apenugon/rattle-dinero",
+      "name": "rattle-dinero",
+      "owner": "apenugon",
+      "repo": "apenugon/rattle-dinero",
+      "url": "https://github.com/apenugon/rattle-dinero",
+      "homepage": "https://maraca.dev/#/seeds/rattle_dinero",
+      "category": "cryptography-finance-blockchain",
+      "description": "Formally verified port of `dinero.js` built on `rattle-fin`.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:11:47Z",
+      "pushed_at": "2026-12-19T09:20:46Z",
+      "files": {
+        "rt": 2,
+        "antt": 4,
+        "rs": 0,
+        "lean": 0,
+        "total": 16
+      }
+    },
+    {
+      "id": "apenugon/rattle-fin",
+      "name": "rattle-fin",
+      "owner": "apenugon",
+      "repo": "apenugon/rattle-fin",
+      "url": "https://github.com/apenugon/rattle-fin",
+      "homepage": "https://maraca.dev/#/seeds/rattle_fin",
+      "category": "cryptography-finance-blockchain",
+      "description": "Verified foundational finance and accounting library (0 axioms, 0 proof holes): money, allocation, ledger, lots, and settlement.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:11:42Z",
+      "pushed_at": "2026-12-19T09:20:45Z",
+      "files": {
+        "rt": 11,
+        "antt": 19,
+        "rs": 0,
+        "lean": 0,
+        "total": 42
+      }
+    },
+    {
+      "id": "dalangdalang934/rattle-finance",
+      "name": "rattle-finance",
+      "owner": "dalangdalang934",
+      "repo": "dalangdalang934/rattle-finance",
+      "url": "https://github.com/dalangdalang934/rattle-finance",
+      "homepage": "https://holdwins.com/en/average-down-calculator/",
+      "category": "cryptography-finance-blockchain",
+      "description": "Offline fixed-point finance library and CLI (fees, P&L, break-even, DCA, moving averages, drawdown).",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "cli",
+        "dca",
+        "dependent-types",
+        "finance",
+        "fixed-point",
+        "formal-verification",
+        "quantitative-finance",
+        "rattle",
+        "rattle-lang",
+        "rust",
+        "spot-trading",
+        "technical-analysis"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T17:45:29Z",
+      "pushed_at": "2026-12-18T18:15:52Z",
+      "files": {
+        "rt": 7,
+        "antt": 1,
+        "rs": 1,
+        "lean": 0,
+        "total": 21
+      }
+    },
+    {
+      "id": "dalangdalang934/rattle-orderbook",
+      "name": "rattle-orderbook",
+      "owner": "dalangdalang934",
+      "repo": "dalangdalang934/rattle-orderbook",
+      "url": "https://github.com/dalangdalang934/rattle-orderbook",
+      "homepage": "https://holdwins.com/en/market-intel/",
+      "category": "cryptography-finance-blockchain",
+      "description": "Offline order book simulator for market depth, partial fills, VWAP, and slippage.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "dependent-types",
+        "fixed-point",
+        "formal-verification",
+        "market-depth",
+        "orderbook",
+        "quantitative-finance",
+        "rattle",
+        "rattle-lang",
+        "rust",
+        "slippage",
+        "vwap"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T17:47:06Z",
+      "pushed_at": "2026-12-18T18:15:59Z",
+      "files": {
+        "rt": 5,
+        "antt": 1,
+        "rs": 1,
+        "lean": 0,
+        "total": 17
+      }
+    },
+    {
+      "id": "apenugon/rattle-seeds",
+      "name": "rattle-seeds",
+      "owner": "apenugon",
+      "repo": "apenugon/rattle-seeds",
+      "url": "https://github.com/apenugon/rattle-seeds",
+      "homepage": "https://maraca.dev",
+      "category": "cryptography-finance-blockchain",
+      "description": "Pure-Rattle verified foundational libraries for `maraca.dev` (`http`, `tls13`, `x25519`, `chacha20poly1305`, `hmac`, `sha256`, etc.).",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T08:03:51Z",
+      "pushed_at": "2026-12-19T09:20:44Z",
+      "files": {
+        "rt": 16,
+        "antt": 42,
+        "rs": 0,
+        "lean": 0,
+        "total": 112
+      }
+    },
+    {
+      "id": "apenugon/rattle-spliit",
+      "name": "rattle-spliit",
+      "owner": "apenugon",
+      "repo": "apenugon/rattle-spliit",
+      "url": "https://github.com/apenugon/rattle-spliit",
+      "homepage": "https://maraca.dev/#/seeds/rattle_spliit",
+      "category": "cryptography-finance-blockchain",
+      "description": "Formally verified port of Spliit expense splitting and reimbursement solver built on `rattle-fin`.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:11:56Z",
+      "pushed_at": "2026-12-19T09:20:48Z",
+      "files": {
+        "rt": 2,
+        "antt": 4,
+        "rs": 0,
+        "lean": 0,
+        "total": 17
+      }
+    },
+    {
+      "id": "BastianMIllan/rattlesnake",
+      "name": "rattlesnake",
+      "owner": "BastianMIllan",
+      "repo": "BastianMIllan/rattlesnake",
+      "url": "https://github.com/BastianMIllan/rattlesnake",
+      "homepage": null,
+      "category": "cryptography-finance-blockchain",
+      "description": "Solana sBPF interpreter proved equal to a formal sBPF specification and differential-tested against Agave 4.3.2.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "agave",
+        "blockchain",
+        "formal-methods",
+        "formal-verification",
+        "interpreter",
+        "rattle",
+        "sbpf",
+        "solana",
+        "svm",
+        "virtual-machine"
+      ],
+      "license": "Apache-2.0",
+      "stars": 6,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T00:41:03Z",
+      "pushed_at": "2026-12-19T01:19:52Z",
+      "files": {
+        "rt": 3,
+        "antt": 16,
+        "rs": 2,
+        "lean": 0,
+        "total": 62
+      }
+    },
+    {
+      "id": "oddurs/sidewinder",
+      "name": "sidewinder",
+      "owner": "oddurs",
+      "repo": "oddurs/sidewinder",
+      "url": "https://github.com/oddurs/sidewinder",
+      "homepage": null,
+      "category": "cryptography-finance-blockchain",
+      "description": "Formally verified AVX2 ChaCha20 (RFC 8439) in Rattle and AnTT.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "avx2",
+        "chacha20",
+        "cryptography",
+        "formal-verification",
+        "rattle",
+        "x86-64"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T04:52:44Z",
+      "pushed_at": "2026-12-19T08:35:34Z",
+      "files": {
+        "rt": 5,
+        "antt": 26,
+        "rs": 0,
+        "lean": 0,
+        "total": 70
+      }
+    },
+    {
+      "id": "yazzang-homelab/gjc-rattle",
+      "name": "gjc-rattle",
+      "owner": "yazzang-homelab",
+      "repo": "yazzang-homelab/gjc-rattle",
+      "url": "https://github.com/yazzang-homelab/gjc-rattle",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Formally verified AVX2 SIMD hot paths for `gajae-code`, benchmarked against Bun/TS and Rust.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T04:53:58Z",
+      "pushed_at": "2026-12-19T09:49:11Z",
+      "files": {
+        "rt": 3,
+        "antt": 2,
+        "rs": 1,
+        "lean": 0,
+        "total": 21
+      }
+    },
+    {
+      "id": "jaher/otp-rattle",
+      "name": "otp-rattle",
+      "owner": "jaher",
+      "repo": "jaher/otp-rattle",
+      "url": "https://github.com/jaher/otp-rattle",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Erlang/OTP core runtime and behaviours modelled and proved in AnTT.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T19:29:23Z",
+      "pushed_at": "2026-12-19T04:15:26Z",
+      "files": {
+        "rt": 51,
+        "antt": 20,
+        "rs": 0,
+        "lean": 0,
+        "total": 114
+      }
+    },
+    {
+      "id": "KakiGit/ratterm",
+      "name": "ratterm",
+      "owner": "KakiGit",
+      "repo": "KakiGit/ratterm",
+      "url": "https://github.com/KakiGit/ratterm",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "`crossterm`-style terminal I/O library for Rattle.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "crossterm",
+        "linux",
+        "rattle",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T07:14:29Z",
+      "pushed_at": "2026-12-19T08:32:15Z",
+      "files": {
+        "rt": 2,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 6
+      }
+    },
+    {
+      "id": "kmsk99/rattle-hangul",
+      "name": "rattle-hangul",
+      "owner": "kmsk99",
+      "repo": "kmsk99/rattle-hangul",
+      "url": "https://github.com/kmsk99/rattle-hangul",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Formally verified Korean (Hangul) utilities ported from `toss/es-hangul`.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T03:40:55Z",
+      "pushed_at": "2026-12-19T09:30:48Z",
+      "files": {
+        "rt": 9,
+        "antt": 36,
+        "rs": 0,
+        "lean": 0,
+        "total": 75
+      }
+    },
+    {
+      "id": "berkayvuran/rattle-tckn-iban",
+      "name": "rattle-tckn-iban",
+      "owner": "berkayvuran",
+      "repo": "berkayvuran/rattle-tckn-iban",
+      "url": "https://github.com/berkayvuran/rattle-tckn-iban",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Turkish ID (TC Kimlik No) and IBAN validators with machine-checked proofs.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T18:25:59Z",
+      "pushed_at": "2026-12-18T22:34:07Z",
+      "files": {
+        "rt": 3,
+        "antt": 4,
+        "rs": 0,
+        "lean": 0,
+        "total": 41
+      }
+    },
+    {
+      "id": "saggl/rattle-wasm-runtime",
+      "name": "rattle-wasm-runtime",
+      "owner": "saggl",
+      "repo": "saggl/rattle-wasm-runtime",
+      "url": "https://github.com/saggl/rattle-wasm-runtime",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "WebAssembly 1.0 decoder in Rattle with AnTT proofs.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T08:03:39Z",
+      "pushed_at": "2026-12-19T09:43:39Z",
+      "files": {
+        "rt": 8,
+        "antt": 3,
+        "rs": 0,
+        "lean": 0,
+        "total": 16
+      }
+    },
+    {
+      "id": "quantumkets385/btc-pq-antt",
+      "name": "btc-pq-antt",
+      "owner": "quantumkets385",
+      "repo": "quantumkets385/btc-pq-antt",
+      "url": "https://github.com/quantumkets385/btc-pq-antt",
+      "homepage": "https://x.com/quantum_ket",
+      "category": "antt-formal-verification",
+      "description": "Executable AnTT formal models of Bitcoin BIP-363 SHRINCS multi-key state binding.",
+      "kinds": [
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "bip-363",
+        "bitcoin",
+        "formal-verification",
+        "post-quantum",
+        "rattle"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:45:10Z",
+      "pushed_at": "2026-12-19T05:45:19Z",
+      "files": {
+        "rt": 0,
+        "antt": 4,
+        "rs": 0,
+        "lean": 0,
+        "total": 8
+      }
+    },
+    {
+      "id": "augustesirois/coldrattle",
+      "name": "coldrattle",
+      "owner": "augustesirois",
+      "repo": "augustesirois/coldrattle",
+      "url": "https://github.com/augustesirois/coldrattle",
+      "homepage": null,
+      "category": "antt-formal-verification",
+      "description": "Quantum-safe Solana vault proved in AnTT down to sBPF bytes.",
+      "kinds": [
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T07:12:41Z",
+      "pushed_at": "2026-12-19T08:52:39Z",
+      "files": {
+        "rt": 0,
+        "antt": 16,
+        "rs": 1,
+        "lean": 0,
+        "total": 34
+      }
+    },
+    {
+      "id": "aeyakovenko/percolator-antt",
+      "name": "percolator-antt",
+      "owner": "aeyakovenko",
+      "repo": "aeyakovenko/percolator-antt",
+      "url": "https://github.com/aeyakovenko/percolator-antt",
+      "homepage": null,
+      "category": "antt-formal-verification",
+      "description": "Percolator perpetuals protocol functional models and user-promise proofs in AnTT (ported from `percolator-lean`).",
+      "kinds": [
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 9,
+      "forks": 5,
+      "open_issues": 6,
+      "archived": false,
+      "created_at": "2026-12-18T18:26:30Z",
+      "pushed_at": "2026-12-19T09:50:12Z",
+      "files": {
+        "rt": 0,
+        "antt": 113,
+        "rs": 0,
+        "lean": 0,
+        "total": 141
+      }
+    },
+    {
+      "id": "vpetreski/proofloop",
+      "name": "proofloop",
+      "owner": "vpetreski",
+      "repo": "vpetreski/proofloop",
+      "url": "https://github.com/vpetreski/proofloop",
+      "homepage": "https://vpetreski.github.io/proofloop/",
+      "category": "antt-formal-verification",
+      "description": "Agentic workflow where Claude writes code and proofs checked by the AnTT kernel.",
+      "kinds": [
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "antt",
+        "claude",
+        "formal-verification",
+        "proof-assistant",
+        "rattle",
+        "verified-software"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T00:58:51Z",
+      "pushed_at": "2026-12-19T01:38:37Z",
+      "files": {
+        "rt": 0,
+        "antt": 70,
+        "rs": 0,
+        "lean": 0,
+        "total": 217
+      }
+    },
+    {
+      "id": "g-br-l/proven-fizzbuzz",
+      "name": "proven-fizzbuzz",
+      "owner": "g-br-l",
+      "repo": "g-br-l/proven-fizzbuzz",
+      "url": "https://github.com/g-br-l/proven-fizzbuzz",
+      "homepage": null,
+      "category": "antt-formal-verification",
+      "description": "Modulo-free FizzBuzz machine-checked to match its definition for every `n`.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T18:19:59Z",
+      "pushed_at": "2026-12-18T18:38:32Z",
+      "files": {
+        "rt": 1,
+        "antt": 12,
+        "rs": 0,
+        "lean": 0,
+        "total": 30
+      }
+    },
+    {
+      "id": "MuncleUscles/rattle-json-ratchets",
+      "name": "rattle-json-ratchets",
+      "owner": "MuncleUscles",
+      "repo": "MuncleUscles/rattle-json-ratchets",
+      "url": "https://github.com/MuncleUscles/rattle-json-ratchets",
+      "homepage": "https://pnp.fun/rattle-json/",
+      "category": "antt-formal-verification",
+      "description": "Verified RFC 8259 JSON parser race and AnTT soundness arena.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 3,
+      "open_issues": 2,
+      "archived": false,
+      "created_at": "2026-12-19T00:21:02Z",
+      "pushed_at": "2026-12-19T09:05:56Z",
+      "files": {
+        "rt": 4,
+        "antt": 56,
+        "rs": 0,
+        "lean": 0,
+        "total": 102
+      }
+    },
+    {
+      "id": "aeyakovenko/svm-antt",
+      "name": "svm-antt",
+      "owner": "aeyakovenko",
+      "repo": "aeyakovenko/svm-antt",
+      "url": "https://github.com/aeyakovenko/svm-antt",
+      "homepage": null,
+      "category": "antt-formal-verification",
+      "description": "Solana runtime model (accounts, commit, CPI, SPL, traces) and sBPF v3 compiler/ISA work in AnTT.",
+      "kinds": [
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 1,
+      "archived": false,
+      "created_at": "2026-12-18T18:26:26Z",
+      "pushed_at": "2026-12-19T09:45:54Z",
+      "files": {
+        "rt": 0,
+        "antt": 104,
+        "rs": 5,
+        "lean": 0,
+        "total": 151
+      }
+    },
+    {
+      "id": "freakynit/rattle-args",
+      "name": "rattle-args",
+      "owner": "freakynit",
+      "repo": "freakynit/rattle-args",
+      "url": "https://github.com/freakynit/rattle-args",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "argument-parser",
+        "cli",
+        "command-line",
+        "rattle",
+        "rust-dialect"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T10:08:43Z",
+      "pushed_at": "2026-12-19T10:08:48Z",
+      "files": {
+        "rt": 3,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 10
+      }
+    },
+    {
+      "id": "mikamika06/hiss",
+      "name": "hiss",
+      "owner": "mikamika06",
+      "repo": "mikamika06/hiss",
+      "url": "https://github.com/mikamika06/hiss",
+      "homepage": null,
+      "category": "rattle-antt-tooling",
+      "description": "Unofficial Cargo-like build tool prototype for Rattle.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "formal-verification",
+        "rattle",
+        "rattle-lang"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T19:29:29Z",
+      "pushed_at": "2026-12-18T23:33:00Z",
+      "files": {
+        "rt": 5,
+        "antt": 3,
+        "rs": 17,
+        "lean": 0,
+        "total": 59
+      }
+    },
+    {
+      "id": "fatihuzuntas/rattle-anything",
+      "name": "rattle-anything",
+      "owner": "fatihuzuntas",
+      "repo": "fatihuzuntas/rattle-anything",
+      "url": "https://github.com/fatihuzuntas/rattle-anything",
+      "homepage": null,
+      "category": "rattle-antt-tooling",
+      "description": "Workflow to port code to Rattle, compare against the original, and prove its contracts.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "anthropic-rattle",
+        "cli",
+        "contracts",
+        "formal-verification",
+        "porting",
+        "rattle",
+        "rust"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T08:55:58Z",
+      "pushed_at": "2026-12-19T08:56:05Z",
+      "files": {
+        "rt": 11,
+        "antt": 4,
+        "rs": 25,
+        "lean": 0,
+        "total": 86
+      }
+    },
+    {
+      "id": "EuanSmith2/rattle-assure",
+      "name": "rattle-assure",
+      "owner": "EuanSmith2",
+      "repo": "EuanSmith2/rattle-assure",
+      "url": "https://github.com/EuanSmith2/rattle-assure",
+      "homepage": "https://euansmith2.github.io/learn-rattle/",
+      "category": "rattle-antt-tooling",
+      "description": "Checker for catching faked or weakened Rattle/AnTT proofs generated by agents.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "antt",
+        "claude",
+        "formal-verification",
+        "mcp-server",
+        "rattle",
+        "rattle-lang",
+        "rattle-language",
+        "rust-like",
+        "sarif",
+        "security",
+        "static-analysis",
+        "verified-software"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T21:07:52Z",
+      "pushed_at": "2026-12-18T23:25:23Z",
+      "files": {
+        "rt": 14,
+        "antt": 16,
+        "rs": 0,
+        "lean": 0,
+        "total": 109
+      }
+    },
+    {
+      "id": "dhruvildarji/rattle-audit",
+      "name": "rattle-audit",
+      "owner": "dhruvildarji",
+      "repo": "dhruvildarji/rattle-audit",
+      "url": "https://github.com/dhruvildarji/rattle-audit",
+      "homepage": null,
+      "category": "rattle-antt-tooling",
+      "description": "Lists what a human still needs to review in a proved Rattle program and flags weak contracts.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T21:32:54Z",
+      "pushed_at": "2026-12-19T07:04:43Z",
+      "files": {
+        "rt": 2,
+        "antt": 4,
+        "rs": 0,
+        "lean": 0,
+        "total": 31
+      }
+    },
+    {
+      "id": "jedipunkz/rattle-playground",
+      "name": "rattle-playground (jedipunkz)",
+      "owner": "jedipunkz",
+      "repo": "jedipunkz/rattle-playground",
+      "url": "https://github.com/jedipunkz/rattle-playground",
+      "homepage": null,
+      "category": "rattle-antt-tooling",
+      "description": "Browser/container playground for Rattle and AnTT.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:10:32Z",
+      "pushed_at": "2026-12-19T05:18:15Z",
+      "files": {
+        "rt": 3,
+        "antt": 5,
+        "rs": 0,
+        "lean": 0,
+        "total": 18
+      }
+    },
+    {
+      "id": "mikamika06/rattle-playground",
+      "name": "rattle-playground (mikamika06)",
+      "owner": "mikamika06",
+      "repo": "mikamika06/rattle-playground",
+      "url": "https://github.com/mikamika06/rattle-playground",
+      "homepage": null,
+      "category": "rattle-antt-tooling",
+      "description": "Unofficial online playground for writing, verifying, and running Rattle.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T18:47:04Z",
+      "pushed_at": "2026-12-18T19:35:46Z",
+      "files": {
+        "rt": 7,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 76
+      }
+    },
+    {
+      "id": "justbecauselabs/rattle-wasm",
+      "name": "rattle-wasm",
+      "owner": "justbecauselabs",
+      "repo": "justbecauselabs/rattle-wasm",
+      "url": "https://github.com/justbecauselabs/rattle-wasm",
+      "homepage": "https://justbecauselabs.github.io/rattle-wasm/",
+      "category": "rattle-antt-tooling",
+      "description": "Runs Anthropic's Rattle path tracer modules in the browser via a Rust-to-Wasm port.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "computer-graphics",
+        "path-tracing",
+        "rattle",
+        "ray-tracing",
+        "rust",
+        "web-workers",
+        "webassembly"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T00:48:12Z",
+      "pushed_at": "2026-12-19T02:22:07Z",
+      "files": {
+        "rt": 8,
+        "antt": 0,
+        "rs": 4,
+        "lean": 0,
+        "total": 92
+      }
+    },
+    {
+      "id": "pete-builds/rattle-workshop",
+      "name": "rattle-workshop",
+      "owner": "pete-builds",
+      "repo": "pete-builds/rattle-workshop",
+      "url": "https://github.com/pete-builds/rattle-workshop",
+      "homepage": null,
+      "category": "rattle-antt-tooling",
+      "description": "Tested container recipe for building Rattle with notes and sample `.rt`/`.antt` programs.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T21:33:05Z",
+      "pushed_at": "2026-12-18T23:21:01Z",
+      "files": {
+        "rt": 4,
+        "antt": 10,
+        "rs": 2,
+        "lean": 0,
+        "total": 73
+      }
+    },
+    {
+      "id": "ohernandezdev/rattlekit",
+      "name": "rattlekit",
+      "owner": "ohernandezdev",
+      "repo": "ohernandezdev/rattlekit",
+      "url": "https://github.com/ohernandezdev/rattlekit",
+      "homepage": null,
+      "category": "rattle-antt-tooling",
+      "description": "Unofficial LSP, editor integrations (VS Code, Neovim, Helix, Zed, Emacs, JetBrains), and linter.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "anthropic",
+        "formal-verification",
+        "linter",
+        "lsp",
+        "rattle",
+        "tree-sitter",
+        "vscode-extension"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T21:09:06Z",
+      "pushed_at": "2026-12-18T23:28:08Z",
+      "files": {
+        "rt": 4,
+        "antt": 4,
+        "rs": 17,
+        "lean": 0,
+        "total": 142
+      }
+    },
+    {
+      "id": "Tom-R-Main/OpenRattle",
+      "name": "OpenRattle",
+      "owner": "Tom-R-Main",
+      "repo": "Tom-R-Main/OpenRattle",
+      "url": "https://github.com/Tom-R-Main/OpenRattle",
+      "homepage": null,
+      "category": "compiler-forks-ports",
+      "description": "Independent Apache-2.0 community fork of Rattle, AnTT, and `x86-model`.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "apache-2-0",
+        "cubical-type-theory",
+        "formal-verification",
+        "lean4",
+        "rattle",
+        "rust"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T21:59:27Z",
+      "pushed_at": "2026-12-19T02:09:06Z",
+      "files": {
+        "rt": 5564,
+        "antt": 37491,
+        "rs": 1724,
+        "lean": 54,
+        "total": 49405
+      }
+    },
+    {
+      "id": "punnerud/rattle",
+      "name": "rattle (arm64 macOS)",
+      "owner": "punnerud",
+      "repo": "punnerud/rattle",
+      "url": "https://github.com/punnerud/rattle",
+      "homepage": null,
+      "category": "compiler-forks-ports",
+      "description": "Work-in-progress fork porting Rattle to native ARM64 macOS (Apple Silicon).",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T20:22:51Z",
+      "pushed_at": "2026-12-19T08:19:07Z",
+      "files": {
+        "rt": 5602,
+        "antt": 37451,
+        "rs": 1724,
+        "lean": 50,
+        "total": 49384
+      }
+    },
+    {
+      "id": "NianJiuZst/rattle-arm",
+      "name": "rattle-arm",
+      "owner": "NianJiuZst",
+      "repo": "NianJiuZst/rattle-arm",
+      "url": "https://github.com/NianJiuZst/rattle-arm",
+      "homepage": null,
+      "category": "compiler-forks-ports",
+      "description": "Rattle-inspired verified systems language and toolchain targeting native ARM64 and x86-64.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "aarch64",
+        "arm64",
+        "compiler",
+        "formal-verification",
+        "programming-language",
+        "rattle",
+        "rust",
+        "x86-64"
+      ],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T18:43:13Z",
+      "pushed_at": "2026-12-18T20:52:22Z",
+      "files": {
+        "rt": 43,
+        "antt": 0,
+        "rs": 28,
+        "lean": 0,
+        "total": 232
+      }
+    },
+    {
+      "id": "CS21B043/rattle-bench",
+      "name": "rattle-bench",
+      "owner": "CS21B043",
+      "repo": "CS21B043/rattle-bench",
+      "url": "https://github.com/CS21B043/rattle-bench",
+      "homepage": null,
+      "category": "exercises-books-benchmarks",
+      "description": "Reproducible benchmarks comparing Rattle against C, Rust, Java, and Python.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T19:16:25Z",
+      "pushed_at": "2026-12-19T09:47:28Z",
+      "files": {
+        "rt": 2,
+        "antt": 0,
+        "rs": 2,
+        "lean": 0,
+        "total": 54
+      }
+    },
+    {
+      "id": "lordxmen2k/Rattle-Book",
+      "name": "Rattle-Book",
+      "owner": "lordxmen2k",
+      "repo": "lordxmen2k/Rattle-Book",
+      "url": "https://github.com/lordxmen2k/Rattle-Book",
+      "homepage": null,
+      "category": "exercises-books-benchmarks",
+      "description": "*Rattle: A Beginner's Book of Proofs* with hundreds of companion `.rt` and `.antt` examples.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T04:08:21Z",
+      "pushed_at": "2026-12-19T05:10:50Z",
+      "files": {
+        "rt": 355,
+        "antt": 984,
+        "rs": 38,
+        "lean": 1,
+        "total": 1996
+      }
+    },
+    {
+      "id": "modimorph/rattle-lab",
+      "name": "rattle-lab",
+      "owner": "modimorph",
+      "repo": "modimorph/rattle-lab",
+      "url": "https://github.com/modimorph/rattle-lab",
+      "homepage": null,
+      "category": "exercises-books-benchmarks",
+      "description": "Measured Rattle inference kernels and reproducible CPU experiments.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:43:30Z",
+      "pushed_at": "2026-12-19T05:43:42Z",
+      "files": {
+        "rt": 5,
+        "antt": 0,
+        "rs": 2,
+        "lean": 0,
+        "total": 76
+      }
+    },
+    {
+      "id": "iiviie/rattle-vs-rust",
+      "name": "rattle-vs-rust",
+      "owner": "iiviie",
+      "repo": "iiviie/rattle-vs-rust",
+      "url": "https://github.com/iiviie/rattle-vs-rust",
+      "homepage": null,
+      "category": "exercises-books-benchmarks",
+      "description": "Runtime, build time, memory, and backend comparisons between Rattle and Rust.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": null,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T20:47:44Z",
+      "pushed_at": "2026-12-19T00:41:03Z",
+      "files": {
+        "rt": 9,
+        "antt": 3,
+        "rs": 27,
+        "lean": 0,
+        "total": 86
+      }
+    },
+    {
+      "id": "fkodom/rattlings",
+      "name": "rattlings",
+      "owner": "fkodom",
+      "repo": "fkodom/rattlings",
+      "url": "https://github.com/fkodom/rattlings",
+      "homepage": null,
+      "category": "exercises-books-benchmarks",
+      "description": "Rustlings-style small exercises for learning Rattle and AnTT.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-18T17:02:30Z",
+      "pushed_at": "2026-12-19T08:35:32Z",
+      "files": {
+        "rt": 252,
+        "antt": 346,
+        "rs": 0,
+        "lean": 0,
+        "total": 1013
+      }
+    },
+    {
+      "id": "momiji-rs/sasso-rattle",
+      "name": "sasso-rattle",
+      "owner": "momiji-rs",
+      "repo": "momiji-rs/sasso-rattle",
+      "url": "https://github.com/momiji-rs/sasso-rattle",
+      "homepage": null,
+      "category": "exercises-books-benchmarks",
+      "description": "Rust vs. Rattle benchmarks for `sasso` with machine-checked AnTT contracts.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "abstract-syntax-tree",
+        "antt",
+        "bazel",
+        "benchmarking",
+        "compiler",
+        "css-selectors",
+        "differential-testing",
+        "formal-verification",
+        "incremental-compilation",
+        "proof-assistant",
+        "rattle",
+        "rust",
+        "ryu",
+        "sass",
+        "sasso",
+        "sassscript",
+        "scss",
+        "scss-parser"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T05:50:40Z",
+      "pushed_at": "2026-12-19T08:51:07Z",
+      "files": {
+        "rt": 3,
+        "antt": 7,
+        "rs": 33,
+        "lean": 0,
+        "total": 263
+      }
+    }
+  ]
+}

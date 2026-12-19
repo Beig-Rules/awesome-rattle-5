@@ -1,0 +1,1970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8fafc">
+<title>Awesome Rattle — Rattle &amp; AnTT Project Index</title>
+<meta name="description" content="A curated index of open-source Rattle (.rt) and AnTT (.antt) projects, loaded live from projects.json.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script>
+try {
+  var __t = localStorage.getItem("awesome-rattle:theme");
+  if (__t === "dark" || __t === "light") {
+    document.documentElement.setAttribute("data-theme", __t);
+  } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+    document.documentElement.setAttribute("data-theme", "dark");
+  }
+} catch (e) {}
+</script>
+<style>
+/* ── Design Tokens ──────────────────────────────────────────── */
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --surface-hover: #f8fafc;
+  --nav-bg: rgba(248, 250, 252, 0.82);
+  --toolbar-bg: rgba(255, 255, 255, 0.88);
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text: #0f172a;
+  --text-2: #475569;
+  --text-3: #64748b;
+  --accent: #c2410c;
+  --accent-2: #d97706;
+  --accent-hover: #9a3412;
+  --accent-soft: #fff7ed;
+  --accent-ring: rgba(194, 65, 12, 0.16);
+  --accent-border: #fed7aa;
+  --accent-text: #9a3412;
+  --grad: linear-gradient(135deg, #c2410c 0%, #f59e0b 100%);
+  --star-bg: #fffbeb;
+  --star-border: #fde68a;
+  --star-text: #92400e;
+  --star-icon: #f59e0b;
+  --rt-bg: #fff7ed;
+  --rt-border: #fed7aa;
+  --rt-text: #9a3412;
+  --antt-bg: #ecfdf5;
+  --antt-border: #a7f3d0;
+  --antt-text: #065f46;
+  --warn-bg: #fefce8;
+  --warn-border: #fde68a;
+  --warn-text: #854d0e;
+  --ok: #10b981;
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 4px 12px -2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-hover: 0 14px 30px -10px rgba(15, 23, 42, 0.12), 0 4px 10px -2px rgba(194, 65, 12, 0.08);
+  --shadow-lg: 0 20px 50px -12px rgba(15, 23, 42, 0.2), 0 4px 14px rgba(15, 23, 42, 0.06);
+  --backdrop: rgba(15, 23, 42, 0.44);
+  --dot-color: rgba(15, 23, 42, 0.055);
+  --glow-a: rgba(194, 65, 12, 0.09);
+  --glow-b: rgba(245, 158, 11, 0.07);
+  --radius-sm: 7px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --nav-h: 52px;
+  --max-w: 1260px;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b0e14;
+  --surface: #121620;
+  --surface-2: #1a202e;
+  --surface-hover: #161b27;
+  --nav-bg: rgba(11, 14, 20, 0.82);
+  --toolbar-bg: rgba(18, 22, 32, 0.88);
+  --border: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --text: #f1f5f9;
+  --text-2: #94a3b8;
+  --text-3: #7c8aa0;
+  --accent: #f97316;
+  --accent-2: #fbbf24;
+  --accent-hover: #fb923c;
+  --accent-soft: rgba(249, 115, 22, 0.14);
+  --accent-ring: rgba(249, 115, 22, 0.25);
+  --accent-border: rgba(251, 146, 60, 0.36);
+  --accent-text: #fdba74;
+  --grad: linear-gradient(135deg, #f97316 0%, #fbbf24 100%);
+  --star-bg: rgba(245, 158, 11, 0.12);
+  --star-border: rgba(245, 158, 11, 0.28);
+  --star-text: #fcd34d;
+  --star-icon: #fbbf24;
+  --rt-bg: rgba(249, 115, 22, 0.12);
+  --rt-border: rgba(251, 146, 60, 0.3);
+  --rt-text: #fdba74;
+  --antt-bg: rgba(16, 185, 129, 0.12);
+  --antt-border: rgba(52, 211, 153, 0.3);
+  --antt-text: #6ee7b7;
+  --warn-bg: rgba(234, 179, 8, 0.1);
+  --warn-border: rgba(250, 204, 21, 0.26);
+  --warn-text: #fde047;
+  --ok: #34d399;
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.36);
+  --shadow-hover: 0 16px 36px -10px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(251, 146, 60, 0.22);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.72);
+  --backdrop: rgba(2, 6, 23, 0.68);
+  --dot-color: rgba(148, 163, 184, 0.08);
+  --glow-a: rgba(249, 115, 22, 0.16);
+  --glow-b: rgba(251, 191, 36, 0.08);
+  color-scheme: dark;
+}
+
+/* ── Reset & Base ───────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  min-height: 100vh;
+  position: relative;
+}
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 300px;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(ellipse 65% 240px at 22% -60px, var(--glow-a), transparent 72%),
+    radial-gradient(ellipse 55% 220px at 82% -80px, var(--glow-b), transparent 72%),
+    radial-gradient(var(--dot-color) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+  mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+}
+.topbar, .container, footer { position: relative; z-index: 1; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::selection { background: var(--accent-soft); color: var(--accent-text); }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.hidden { display: none !important; }
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+/* ── Topbar ─────────────────────────────────────────────────── */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: var(--nav-h);
+  background: var(--nav-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.brand-mark {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--grad);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex: none;
+  box-shadow: 0 2px 8px rgba(194, 65, 12, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+.nav-links { display: flex; align-items: center; gap: 4px; margin-left: 6px; }
+.nav-link {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s, color 0.15s;
+}
+.nav-link:hover { background: var(--surface-2); color: var(--text); }
+.topbar-spacer { flex: 1; }
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-3);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+.status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); flex: none; }
+.status-dot.loading { background: var(--text-3); }
+.status-dot.error { background: #dc2626; }
+.icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-2);
+  display: inline-grid;
+  place-items: center;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+  flex: none;
+}
+.icon-btn:hover { border-color: var(--border-strong); color: var(--text); background: var(--surface-2); }
+
+/* ── Hero ───────────────────────────────────────────────────── */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  flex-wrap: wrap;
+  padding: 20px 0 14px;
+}
+.hero-copy { min-width: 0; flex: 1 1 380px; }
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.3vw, 28px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.18;
+}
+.title-accent {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero-sub {
+  margin-top: 4px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--text-2);
+  max-width: 66ch;
+}
+.hero-sub code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 1px 5px;
+  border-radius: 4px;
+  color: var(--text);
+}
+.metrics {
+  display: flex;
+  align-items: center;
+  background: var(--toolbar-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-xs);
+  flex: none;
+}
+.metric {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 15px;
+  position: relative;
+}
+.metric + .metric::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 22%;
+  bottom: 22%;
+  width: 1px;
+  background: var(--border);
+}
+.metric-val {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.metric-lbl { font-size: 11px; color: var(--text-3); white-space: nowrap; }
+
+.disclaimer {
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  color: var(--warn-text);
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.disclaimer svg { flex: none; margin-top: 2px; }
+
+/* ── Toolbar ────────────────────────────────────────────────── */
+.toolbar-wrap {
+  position: sticky;
+  top: calc(var(--nav-h) + 8px);
+  z-index: 30;
+  margin-bottom: 12px;
+}
+.toolbar {
+  background: var(--toolbar-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 8px 10px;
+}
+.toolbar-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.search-wrap { position: relative; flex: 1 1 260px; min-width: 190px; }
+.search-icon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-3);
+  pointer-events: none;
+  display: flex;
+}
+.search-input {
+  width: 100%;
+  height: 36px;
+  padding: 0 56px 0 34px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+.search-input::placeholder { color: var(--text-3); }
+.search-input:focus {
+  outline: none;
+  background: var(--surface);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+.search-clear {
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--text-3);
+}
+.search-clear:hover { background: var(--surface-2); color: var(--text); }
+.kbd {
+  position: absolute;
+  right: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1;
+  color: var(--text-3);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px 6px;
+  pointer-events: none;
+}
+.toolbar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ctrl-label { font-size: 11.5px; color: var(--text-3); display: inline-flex; align-items: center; gap: 5px; }
+.select-ctrl {
+  height: 36px;
+  padding: 0 28px 0 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 9px center;
+  cursor: pointer;
+}
+.select-ctrl:hover { border-color: var(--border-strong); }
+.select-ctrl:focus { outline: none; border-color: var(--accent); }
+.segmented {
+  display: inline-flex;
+  height: 36px;
+  padding: 2px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.segmented button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 10px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-3);
+  border-radius: 4px;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+.segmented button:hover { color: var(--text); }
+.segmented button.on { background: var(--surface); color: var(--text); box-shadow: var(--shadow-xs); }
+
+.filter-btn {
+  height: 36px;
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.filter-btn:hover { border-color: var(--border-strong); color: var(--text); }
+.filter-btn.has-active {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.filter-count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  display: inline-grid;
+  place-items: center;
+}
+.chev { transition: transform 0.2s; display: inline-flex; }
+.toolbar.collapsed .chev { transform: rotate(-90deg); }
+
+.filter-drawer {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 0.2s ease, opacity 0.15s ease;
+  opacity: 1;
+}
+.toolbar.collapsed .filter-drawer {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  pointer-events: none;
+}
+.filter-drawer-in { overflow: visible; min-height: 0; }
+.toolbar.collapsed .filter-drawer-in { overflow: hidden; }
+.filter-rows {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ms-wrap { position: relative; }
+.ms-trigger {
+  height: 34px;
+  padding: 0 10px 0 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.ms-trigger:hover { border-color: var(--border-strong); color: var(--text); }
+.ms-trigger.active {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.ms-trigger .ms-val {
+  color: var(--text-3);
+  font-weight: 400;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ms-trigger.active .ms-val { color: var(--accent-text); font-weight: 500; }
+.ms-badge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  display: inline-grid;
+  place-items: center;
+}
+.ms-trigger .ms-chev { color: var(--text-3); display: inline-flex; transition: transform 0.15s; }
+.ms-wrap.open .ms-trigger .ms-chev { transform: rotate(180deg); }
+.ms-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 50;
+  min-width: 240px;
+  max-width: min(320px, calc(100vw - 32px));
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  padding: 6px;
+  display: none;
+}
+.ms-wrap.open .ms-menu { display: block; }
+.ms-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 6px 6px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+  font-size: 11px;
+  color: var(--text-3);
+}
+.ms-head-actions { display: inline-flex; gap: 8px; }
+.ms-link { font-size: 11px; font-weight: 500; color: var(--accent-text); padding: 1px 3px; border-radius: 3px; }
+.ms-link:hover { background: var(--accent-soft); }
+.ms-search {
+  width: 100%;
+  height: 30px;
+  margin-bottom: 5px;
+  padding: 0 9px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12.5px;
+  color: var(--text);
+}
+.ms-search:focus { outline: none; border-color: var(--accent); }
+.ms-list { max-height: 250px; overflow-y: auto; display: flex; flex-direction: column; gap: 1px; }
+.ms-opt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  color: var(--text-2);
+  cursor: pointer;
+  user-select: none;
+}
+.ms-opt:hover { background: var(--surface-2); color: var(--text); }
+.ms-opt input[type="checkbox"] {
+  accent-color: var(--accent);
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+  flex: none;
+}
+.ms-opt-label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ms-opt-cnt { font-family: var(--font-mono); font-size: 11px; color: var(--text-3); flex: none; }
+.ms-empty { padding: 10px 8px; font-size: 12px; color: var(--text-3); text-align: center; }
+
+/* ── Results Bar ────────────────────────────────────────────── */
+.results-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 24px;
+  margin-bottom: 12px;
+  font-size: 12.5px;
+  color: var(--text-3);
+  flex-wrap: wrap;
+}
+.results-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.results-bar strong { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.reset-link {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent-text);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.reset-link:hover { background: var(--accent-soft); }
+
+/* ── Groups ─────────────────────────────────────────────────── */
+.group-section + .group-section { margin-top: 28px; }
+.group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.group-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.group-desc { font-size: 12.5px; color: var(--text-3); margin-top: 2px; }
+.group-meta { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-3); white-space: nowrap; }
+
+/* ── Grid Cards ─────────────────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(350px, 100%), 1fr));
+  gap: 16px;
+}
+.card {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 17px 19px 14px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--grad);
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+.card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+.card:hover::before { opacity: 1; }
+.card-head { display: flex; align-items: flex-start; gap: 11px; }
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  flex: none;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--text-2);
+  overflow: hidden;
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card-title-wrap { flex: 1; min-width: 0; }
+.card-name {
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.15s;
+}
+.card:hover .card-name { color: var(--accent-text); }
+.card-repo {
+  display: inline-block;
+  max-width: 100%;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-repo:hover { color: var(--text); text-decoration: underline; }
+.card-stars { display: flex; flex-direction: column; align-items: flex-end; flex: none; }
+.star-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--star-text);
+  background: var(--star-bg);
+  border: 1px solid var(--star-border);
+  padding: 2px 7px;
+  border-radius: 999px;
+  line-height: 1.35;
+}
+.star-val svg { color: var(--star-icon); }
+.official-tag {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-text);
+}
+.card-desc {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--text-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+.card-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 12px; }
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  border: 1px solid transparent;
+  color: var(--text-2);
+  white-space: nowrap;
+}
+.pill.rt {
+  background: var(--rt-bg);
+  border-color: var(--rt-border);
+  color: var(--rt-text);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+.pill.antt {
+  background: var(--antt-bg);
+  border-color: var(--antt-border);
+  color: var(--antt-text);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+.pill.cat { font-size: 11px; color: var(--text-3); background: var(--bg); border-color: var(--border); }
+.card-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--text-3);
+  flex-wrap: wrap;
+}
+.lic-badge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+}
+.foot-spacer { flex: 1; }
+
+/* ── Table View ─────────────────────────────────────────────── */
+.table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+  box-shadow: var(--shadow-xs);
+}
+table { width: 100%; border-collapse: collapse; min-width: 780px; }
+th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+tbody tr:last-child td { border-bottom: none; }
+th {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-3);
+  background: var(--surface-2);
+  white-space: nowrap;
+  user-select: none;
+}
+th.sortable { cursor: pointer; }
+th.sortable:hover { color: var(--text); }
+th .sort-ind { font-family: var(--font-mono); margin-left: 4px; font-size: 10px; opacity: 0.7; }
+tbody tr { cursor: pointer; transition: background 0.12s; }
+tbody tr:hover { background: var(--surface-hover); }
+td.num, th.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-name { font-weight: 600; color: var(--text); }
+.t-repo { font-family: var(--font-mono); font-size: 11px; color: var(--text-3); }
+.t-desc { font-size: 12.5px; color: var(--text-2); max-width: 380px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ── States ─────────────────────────────────────────────────── */
+.skel {
+  height: 190px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: linear-gradient(90deg, var(--surface) 25%, var(--surface-2) 50%, var(--surface) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer { to { background-position: -200% 0; } }
+.state-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 44px 24px;
+  text-align: center;
+}
+.state-box h2 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+.state-box p { font-size: 14px; color: var(--text-2); max-width: 56ch; margin: 0 auto 8px; }
+.state-box code {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.btn-row { display: flex; gap: 10px; justify-content: center; margin-top: 18px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 15px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 1px 3px rgba(194, 65, 12, 0.3);
+}
+.btn-primary:hover { background: var(--accent-hover); }
+.btn-secondary { background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+.btn-secondary:hover { border-color: var(--border-strong); background: var(--surface-2); }
+
+/* ── Detail Drawer ──────────────────────────────────────────── */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--backdrop);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0s 0.2s;
+  display: flex;
+  justify-content: flex-end;
+}
+.drawer-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.2s ease, visibility 0s;
+}
+.drawer {
+  position: relative;
+  width: min(560px, 100vw);
+  height: 100%;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(24px);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.drawer::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: var(--grad); z-index: 2; }
+.drawer-backdrop.open .drawer { transform: translateX(0); }
+.drawer-head {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 20px 22px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.drawer-head .avatar { width: 44px; height: 44px; border-radius: 10px; font-size: 16px; }
+.drawer-title { flex: 1; min-width: 0; }
+.drawer-title h2 { font-family: var(--font-display); font-size: 20px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.25; word-break: break-word; }
+.drawer-sub { font-family: var(--font-mono); font-size: 12px; color: var(--text-3); margin-top: 2px; word-break: break-all; }
+.drawer-body { flex: 1; overflow-y: auto; padding: 20px 22px 28px; }
+.fact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.fact { background: var(--bg); padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.fact-lbl { font-size: 11px; color: var(--text-3); }
+.fact-val { font-family: var(--font-mono); font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.d-section { margin-bottom: 20px; }
+.d-section:last-child { margin-bottom: 0; }
+.d-label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); margin-bottom: 7px; }
+.d-section p { font-size: 14px; line-height: 1.65; color: var(--text-2); }
+.meta-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 16px; }
+.meta-item { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; padding-bottom: 6px; border-bottom: 1px dashed var(--border); }
+.meta-item .k { color: var(--text-3); }
+.meta-item .v { font-family: var(--font-mono); font-size: 12px; color: var(--text); text-align: right; }
+.drawer-foot {
+  flex: none;
+  padding: 14px 22px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ── Footer ─────────────────────────────────────────────────── */
+footer {
+  margin-top: 40px;
+  padding: 20px 0 32px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+footer a { color: var(--accent-text); }
+footer a:hover { text-decoration: underline; }
+
+@media (max-width: 720px) {
+  .container { padding: 0 14px; }
+  .nav-links, .status-pill { display: none; }
+  .metrics { width: 100%; overflow-x: auto; }
+  .fact-grid { grid-template-columns: repeat(2, 1fr); }
+  .meta-list { grid-template-columns: 1fr; }
+  .filter-row { flex-direction: column; gap: 4px; }
+  .filter-label { width: auto; padding-top: 0; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="./" id="brandLink">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L3 7v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V7l-9-5z"/><path d="m9 12 2 2 4-4"/></svg>
+      </span>
+      <span>Awesome Rattle</span>
+    </a>
+    <nav class="nav-links" aria-label="Links">
+      <a class="nav-link" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener noreferrer">anthropics/rattle</a>
+      <a class="nav-link" href="https://github.com/freakynit/awesome-rattle/blob/main/projects.json" target="_blank" rel="noopener noreferrer">projects.json</a>
+    </nav>
+    <div class="topbar-spacer"></div>
+    <span class="status-pill" id="statusPill">
+      <span class="status-dot loading" id="statusDot"></span>
+      <span id="statusText">Loading…</span>
+    </span>
+    <button class="icon-btn" id="themeBtn" type="button" title="Toggle light/dark theme" aria-label="Toggle theme">
+      <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.07 7.07-1.41 1.41m11.32-11.32-1.41 1.41"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1><span class="title-accent">Rattle</span> &amp; AnTT Project Index</h1>
+      <p class="hero-sub" id="heroSub">
+        Curated open-source projects written in Rattle (<code>.rt</code>) and formal verification work in AnTT (<code>.antt</code>), loaded live from <code>projects.json</code>.
+      </p>
+    </div>
+    <div class="metrics" id="metrics">
+      <div class="metric"><span class="metric-val" id="mTotal">—</span><span class="metric-lbl">Projects</span></div>
+      <div class="metric"><span class="metric-val" id="mBoth">—</span><span class="metric-lbl">Rattle + AnTT</span></div>
+      <div class="metric"><span class="metric-val" id="mCats">—</span><span class="metric-lbl">Categories</span></div>
+      <div class="metric"><span class="metric-val" id="mStars">—</span><span class="metric-lbl">Community ★</span></div>
+    </div>
+  </section>
+
+  <div class="disclaimer hidden" id="disclaimerBox" role="note">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></svg>
+    <span id="disclaimerText"></span>
+  </div>
+
+  <div class="toolbar-wrap">
+    <div class="toolbar" id="toolbar">
+      <div class="toolbar-main">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </span>
+          <input class="search-input" id="searchInput" type="search" placeholder="Search projects, owners, topics, descriptions…" autocomplete="off" aria-label="Search projects">
+          <button class="search-clear hidden" id="searchClear" type="button" aria-label="Clear search">&times;</button>
+          <span class="kbd" id="searchKbd">/</span>
+        </div>
+
+        <div class="toolbar-actions">
+          <label class="ctrl-label">
+            <span>Group</span>
+            <select class="select-ctrl" id="groupSelect" aria-label="Group projects">
+              <option value="category">Category</option>
+              <option value="none">None</option>
+              <option value="kind">Language / Proof</option>
+              <option value="license">License</option>
+              <option value="owner">Owner</option>
+            </select>
+          </label>
+
+          <label class="ctrl-label">
+            <span>Sort</span>
+            <select class="select-ctrl" id="sortSelect" aria-label="Sort projects">
+              <option value="default">Curated (A–Z)</option>
+              <option value="stars">Stars (High → Low)</option>
+              <option value="forks">Forks (High → Low)</option>
+              <option value="pushed">Recently updated</option>
+              <option value="created">Newest created</option>
+              <option value="rt">Most .rt files</option>
+              <option value="antt">Most .antt files</option>
+              <option value="name">Name (A–Z)</option>
+            </select>
+          </label>
+
+          <div class="segmented" role="group" aria-label="View mode">
+            <button type="button" id="viewCards" class="on" aria-pressed="true">Cards</button>
+            <button type="button" id="viewTable" aria-pressed="false">Table</button>
+          </div>
+
+          <button type="button" class="filter-btn" id="filterToggle" aria-expanded="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+            <span>Filters</span>
+            <span class="filter-count hidden" id="filterCount">0</span>
+            <span class="chev" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-drawer">
+        <div class="filter-drawer-in">
+          <div class="filter-rows">
+            <div class="ms-wrap" id="msKind" data-ms="kind"></div>
+            <div class="ms-wrap" id="msCat" data-ms="cat"></div>
+            <div class="ms-wrap" id="msLic" data-ms="lic"></div>
+            <button type="button" class="reset-link hidden" id="drawerResetBtn">Clear all</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="results-bar">
+    <div class="results-left">
+      <span id="resultsSummary">Loading projects…</span>
+      <button type="button" class="reset-link hidden" id="resetBtn">Reset filters</button>
+    </div>
+    <span class="mono" id="updatedAt"></span>
+  </div>
+
+  <section id="content" aria-live="polite">
+    <div class="grid">
+      <div class="skel"></div><div class="skel"></div><div class="skel"></div>
+      <div class="skel"></div><div class="skel"></div><div class="skel"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>Data source: <a href="https://github.com/freakynit/awesome-rattle/blob/main/projects.json" target="_blank" rel="noopener noreferrer"><code>projects.json</code></a></span>
+    <span>Unofficial community index · Not affiliated with Anthropic</span>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true">
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+    <div class="drawer-head">
+      <div class="avatar" id="dAvatar"></div>
+      <div class="drawer-title">
+        <h2 id="dTitle"></h2>
+        <div class="drawer-sub" id="dSub"></div>
+      </div>
+      <button class="icon-btn" id="drawerClose" type="button" aria-label="Close details">&times;</button>
+    </div>
+    <div class="drawer-body" id="dBody"></div>
+    <div class="drawer-foot" id="dFoot"></div>
+  </aside>
+</div>
+
+<script>
+(() => {
+  "use strict";
+
+  const DATA_URL = "https://raw.githubusercontent.com/freakynit/awesome-rattle/main/projects.json";
+  const THEME_KEY = "awesome-rattle:theme";
+
+  const state = {
+    data: null,
+    projects: [],
+    categories: [],
+    catMap: new Map(),
+    search: "",
+    kindsSel: new Set(),      // both | rattle-only | antt-only (empty = all)
+    categoriesSel: new Set(),
+    licensesSel: new Set(),
+    openDropdown: null,       // kind | cat | lic | null
+    catFilterQuery: "",
+    group: "category", // category | none | kind | license | owner
+    sort: "default",   // default | stars | forks | pushed | created | rt | antt | name
+    view: "cards",     // cards | table
+    filtersOpen: true,
+    activeId: null,
+  };
+
+  const $ = (id) => document.getElementById(id);
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function safeUrl(u) {
+    if (!u || typeof u !== "string") return null;
+    try {
+      const parsed = new URL(u);
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") return parsed.href;
+    } catch (_) {}
+    return null;
+  }
+
+  function fmtNum(n) {
+    const v = Number(n || 0);
+    if (v >= 1000) return (v / 1000).toFixed(v >= 10000 ? 1 : 1).replace(/\.0$/, "") + "k";
+    return v.toLocaleString("en-US");
+  }
+
+  function fmtDate(iso) {
+    if (!iso) return "—";
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return "—";
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
+  }
+
+  function timeAgo(iso) {
+    if (!iso) return "—";
+    const diff = Date.now() - new Date(iso).getTime();
+    if (!Number.isFinite(diff) || diff < 0) return fmtDate(iso);
+    const mins = Math.floor(diff / 60000);
+    if (mins < 60) return mins + "m ago";
+    const hrs = Math.floor(mins / 60);
+    if (hrs < 24) return hrs + "h ago";
+    const days = Math.floor(hrs / 24);
+    if (days < 30) return days + "d ago";
+    return fmtDate(iso);
+  }
+
+  function kindKey(p) {
+    const hasRt = p.kinds.includes("rattle");
+    const hasAntt = p.kinds.includes("antt");
+    if (hasRt && hasAntt) return "both";
+    if (hasRt) return "rattle-only";
+    return "antt-only";
+  }
+
+  function kindLabel(k) {
+    if (k === "both") return "Rattle + AnTT";
+    if (k === "rattle-only") return "Rattle only";
+    if (k === "antt-only") return "AnTT only";
+    return k;
+  }
+
+  function avatarHtml(owner, size = 36) {
+    const init = esc((owner || "?").slice(0, 2).toUpperCase());
+    const src = `https://github.com/${encodeURIComponent(owner)}.png?size=${size * 2}`;
+    return `<img src="${src}" alt="" loading="lazy" onerror="this.remove();this.parentNode.textContent='${init}'">`;
+  }
+
+  function starIcon() {
+    return `<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`;
+  }
+
+  function syncThemeIcon() {
+    const dark = document.documentElement.getAttribute("data-theme") === "dark";
+    $("themeIcon").innerHTML = dark
+      ? `<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>`
+      : `<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.07 7.07-1.41 1.41m11.32-11.32-1.41 1.41"/>`;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? "#0b0e14" : "#f8fafc");
+  }
+
+  function toggleTheme() {
+    const dark = document.documentElement.getAttribute("data-theme") === "dark";
+    const next = dark ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+    syncThemeIcon();
+  }
+
+  function loadStateFromUrl() {
+    const params = new URLSearchParams(location.search);
+    if (params.has("q")) state.search = params.get("q");
+    if (params.has("kind")) {
+      const vals = params.get("kind").split(",").filter((v) => v && v !== "all");
+      state.kindsSel = new Set(vals.flatMap((v) => (v === "has-antt" ? ["both", "antt-only"] : [v])));
+    }
+    if (params.has("cat")) state.categoriesSel = new Set(params.get("cat").split(",").filter(Boolean));
+    if (params.has("lic")) state.licensesSel = new Set(params.get("lic").split(",").filter(Boolean));
+    if (params.has("group")) state.group = params.get("group");
+    if (params.has("sort")) state.sort = params.get("sort");
+    if (params.has("view")) state.view = params.get("view") === "table" ? "table" : "cards";
+
+    $("searchInput").value = state.search;
+    $("groupSelect").value = state.group;
+    $("sortSelect").value = state.sort;
+    syncViewButtons();
+  }
+
+  function saveStateToUrl() {
+    const params = new URLSearchParams();
+    if (state.search.trim()) params.set("q", state.search.trim());
+    if (state.kindsSel.size) params.set("kind", [...state.kindsSel].join(","));
+    if (state.categoriesSel.size) params.set("cat", [...state.categoriesSel].join(","));
+    if (state.licensesSel.size) params.set("lic", [...state.licensesSel].join(","));
+    if (state.group !== "category") params.set("group", state.group);
+    if (state.sort !== "default") params.set("sort", state.sort);
+    if (state.view !== "cards") params.set("view", state.view);
+    const qs = params.toString();
+    const next = qs ? `${location.pathname}?${qs}` : location.pathname;
+    history.replaceState(null, "", next);
+  }
+
+  function syncViewButtons() {
+    const isCards = state.view === "cards";
+    $("viewCards").classList.toggle("on", isCards);
+    $("viewCards").setAttribute("aria-pressed", String(isCards));
+    $("viewTable").classList.toggle("on", !isCards);
+    $("viewTable").setAttribute("aria-pressed", String(!isCards));
+  }
+
+  function matchesSearch(p, q) {
+    if (!q) return true;
+    const catName = state.catMap.get(p.category)?.name || "";
+    const hay = [
+      p.name, p.owner, p.repo, p.description, catName,
+      p.license || "Unknown", ...(p.topics || []), ...(p.kinds || []),
+    ].join(" ").toLowerCase();
+    return q.split(/\s+/).every((tok) => hay.includes(tok));
+  }
+
+  function filterProjects({ ignoreKind = false, ignoreCat = false, ignoreLic = false } = {}) {
+    const q = state.search.trim().toLowerCase();
+    return state.projects.filter((p) => {
+      if (!matchesSearch(p, q)) return false;
+      if (!ignoreKind && state.kindsSel.size && !state.kindsSel.has(kindKey(p))) return false;
+      if (!ignoreCat && state.categoriesSel.size && !state.categoriesSel.has(p.category)) return false;
+      if (!ignoreLic && state.licensesSel.size && !state.licensesSel.has(p.license || "Unknown")) return false;
+      return true;
+    });
+  }
+
+  function sortProjects(list) {
+    const arr = [...list];
+    switch (state.sort) {
+      case "stars": return arr.sort((a, b) => (b.stars || 0) - (a.stars || 0) || a.name.localeCompare(b.name));
+      case "forks": return arr.sort((a, b) => (b.forks || 0) - (a.forks || 0) || a.name.localeCompare(b.name));
+      case "pushed": return arr.sort((a, b) => (b.pushed_at || "").localeCompare(a.pushed_at || ""));
+      case "created": return arr.sort((a, b) => (b.created_at || "").localeCompare(a.created_at || ""));
+      case "rt": return arr.sort((a, b) => (b.files?.rt || 0) - (a.files?.rt || 0) || a.name.localeCompare(b.name));
+      case "antt": return arr.sort((a, b) => (b.files?.antt || 0) - (a.files?.antt || 0) || a.name.localeCompare(b.name));
+      case "name": return arr.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }));
+      default: return arr.sort((a, b) => {
+        if (a.official !== b.official) return a.official ? -1 : 1;
+        return a.name.localeCompare(b.name, undefined, { sensitivity: "base" });
+      });
+    }
+  }
+
+  function groupProjects(list) {
+    if (state.group === "none") {
+      return [{ key: "all", label: null, desc: null, items: list }];
+    }
+    const groups = new Map();
+    for (const p of list) {
+      let key, label, desc = null;
+      if (state.group === "category") {
+        const c = state.catMap.get(p.category);
+        key = p.category;
+        label = c ? c.name : p.category;
+        desc = c?.description || null;
+      } else if (state.group === "kind") {
+        key = kindKey(p);
+        label = kindLabel(key);
+      } else if (state.group === "license") {
+        key = p.license || "Unknown";
+        label = key;
+      } else if (state.group === "owner") {
+        key = p.owner;
+        label = p.owner;
+      }
+      if (!groups.has(key)) groups.set(key, { key, label, desc, items: [] });
+      groups.get(key).items.push(p);
+    }
+    const out = [...groups.values()];
+    if (state.group === "category") {
+      const order = new Map(state.categories.map((c, i) => [c.id, i]));
+      out.sort((a, b) => (order.get(a.key) ?? 999) - (order.get(b.key) ?? 999));
+    } else if (state.group === "kind") {
+      const order = { both: 0, "rattle-only": 1, "antt-only": 2 };
+      out.sort((a, b) => (order[a.key] ?? 9) - (order[b.key] ?? 9));
+    } else if (state.group === "owner") {
+      out.sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
+    } else {
+      out.sort((a, b) => {
+        if (a.key === "Unknown") return 1;
+        if (b.key === "Unknown") return -1;
+        return b.items.length - a.items.length || a.label.localeCompare(b.label);
+      });
+    }
+    return out;
+  }
+
+  function chevSvg() {
+    return `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
+  }
+
+  function renderMultiSelect(elId, { key, label, options, selectedSet, searchable = false, searchQuery = "" }) {
+    const wrap = $(elId);
+    if (!wrap) return;
+    const isOpen = state.openDropdown === key;
+    wrap.classList.toggle("open", isOpen);
+
+    let summary = "All";
+    if (selectedSet.size === 1) {
+      const only = [...selectedSet][0];
+      const match = options.find((o) => o.value === only);
+      summary = match ? match.label : only;
+    } else if (selectedSet.size > 1) {
+      summary = `${selectedSet.size} selected`;
+    }
+
+    const q = searchable ? searchQuery.trim().toLowerCase() : "";
+    const shown = q ? options.filter((o) => o.label.toLowerCase().includes(q)) : options;
+
+    const optsHtml = shown.length
+      ? shown.map((o) => `
+        <label class="ms-opt">
+          <input type="checkbox" value="${esc(o.value)}" ${selectedSet.has(o.value) ? "checked" : ""}>
+          <span class="ms-opt-label" title="${esc(o.label)}">${esc(o.label)}</span>
+          <span class="ms-opt-cnt">${o.count}</span>
+        </label>
+      `).join("")
+      : `<div class="ms-empty">No matches</div>`;
+
+    wrap.innerHTML = `
+      <button type="button" class="ms-trigger ${selectedSet.size ? "active" : ""}" data-ms-toggle="${esc(key)}" aria-expanded="${isOpen}" aria-haspopup="listbox">
+        <span>${esc(label)}:</span>
+        <span class="ms-val">${esc(summary)}</span>
+        ${selectedSet.size ? `<span class="ms-badge">${selectedSet.size}</span>` : ""}
+        <span class="ms-chev" aria-hidden="true">${chevSvg()}</span>
+      </button>
+      <div class="ms-menu" role="listbox" aria-multiselectable="true" aria-label="${esc(label)} filter">
+        <div class="ms-head">
+          <span>Select ${esc(label.toLowerCase())}</span>
+          <span class="ms-head-actions">
+            <button type="button" class="ms-link" data-ms-all="${esc(key)}">All</button>
+            <button type="button" class="ms-link" data-ms-clear="${esc(key)}">Clear</button>
+          </span>
+        </div>
+        ${searchable ? `<input type="search" class="ms-search" data-ms-search="${esc(key)}" placeholder="Filter ${esc(label.toLowerCase())}…" value="${esc(searchQuery)}" autocomplete="off">` : ""}
+        <div class="ms-list">${optsHtml}</div>
+      </div>
+    `;
+
+    // Restore focus to internal search box if this dropdown is open & was filtering
+    if (isOpen && searchable && wrap.dataset.focusSearch === "1") {
+      delete wrap.dataset.focusSearch;
+      const inp = wrap.querySelector(".ms-search");
+      if (inp) {
+        inp.focus();
+        inp.setSelectionRange(inp.value.length, inp.value.length);
+      }
+    }
+  }
+
+  function renderChips() {
+    // Kind dropdown
+    const baseForKind = filterProjects({ ignoreKind: true });
+    const kindOptions = [
+      { value: "both", label: "Rattle + AnTT", count: baseForKind.filter((p) => kindKey(p) === "both").length },
+      { value: "rattle-only", label: "Rattle only", count: baseForKind.filter((p) => kindKey(p) === "rattle-only").length },
+      { value: "antt-only", label: "AnTT only", count: baseForKind.filter((p) => kindKey(p) === "antt-only").length },
+    ];
+    renderMultiSelect("msKind", {
+      key: "kind",
+      label: "Kind",
+      options: kindOptions,
+      selectedSet: state.kindsSel,
+    });
+
+    // Category dropdown (searchable!)
+    const baseForCat = filterProjects({ ignoreCat: true });
+    const cMap = new Map();
+    for (const p of baseForCat) cMap.set(p.category, (cMap.get(p.category) || 0) + 1);
+    const catOptions = state.categories.map((c) => ({
+      value: c.id,
+      label: c.name,
+      count: cMap.get(c.id) || 0,
+    }));
+    renderMultiSelect("msCat", {
+      key: "cat",
+      label: "Category",
+      options: catOptions,
+      selectedSet: state.categoriesSel,
+      searchable: true,
+      searchQuery: state.catFilterQuery,
+    });
+
+    // License dropdown
+    const baseForLic = filterProjects({ ignoreLic: true });
+    const lMap = new Map();
+    for (const p of state.projects) {
+      const k = p.license || "Unknown";
+      if (!lMap.has(k)) lMap.set(k, 0);
+    }
+    for (const p of baseForLic) {
+      const k = p.license || "Unknown";
+      lMap.set(k, (lMap.get(k) || 0) + 1);
+    }
+    const licKeys = [...lMap.keys()].sort((a, b) => {
+      if (a === "Unknown") return 1;
+      if (b === "Unknown") return -1;
+      return a.localeCompare(b);
+    });
+    const licOptions = licKeys.map((l) => ({ value: l, label: l, count: lMap.get(l) }));
+    renderMultiSelect("msLic", {
+      key: "lic",
+      label: "License",
+      options: licOptions,
+      selectedSet: state.licensesSel,
+    });
+
+    // Active filter badge
+    const activeCount = state.kindsSel.size + state.categoriesSel.size + state.licensesSel.size;
+    $("filterCount").textContent = String(activeCount);
+    $("filterCount").classList.toggle("hidden", activeCount === 0);
+    $("filterToggle").classList.toggle("has-active", activeCount > 0);
+    $("drawerResetBtn").classList.toggle("hidden", activeCount === 0);
+    $("resetBtn").classList.toggle("hidden", activeCount === 0 && !state.search.trim());
+  }
+
+  function closeDropdowns() {
+    if (!state.openDropdown) return;
+    state.openDropdown = null;
+    document.querySelectorAll(".ms-wrap.open").forEach((el) => {
+      el.classList.remove("open");
+      el.querySelector(".ms-trigger")?.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  function renderCard(p) {
+    const catName = state.catMap.get(p.category)?.name || p.category;
+    const rt = p.files?.rt || 0;
+    const antt = p.files?.antt || 0;
+    const lic = p.license || "No license";
+    const gh = safeUrl(p.url) || "#";
+
+    return `
+      <article class="card" tabindex="0" data-id="${esc(p.id)}">
+        <div class="card-head">
+          <div class="avatar">${avatarHtml(p.owner, 36)}</div>
+          <div class="card-title-wrap">
+            <div class="card-name">${esc(p.name)}</div>
+            <a class="card-repo" href="${esc(gh)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">${esc(p.repo)}</a>
+          </div>
+          <div class="card-stars">
+            <span class="star-val" title="GitHub stars">${starIcon()} ${fmtNum(p.stars)}</span>
+            ${p.official ? `<span class="official-tag">Official</span>` : ""}
+          </div>
+        </div>
+        <p class="card-desc">${esc(p.description)}</p>
+        <div class="card-tags">
+          ${rt > 0 ? `<span class="pill rt">${fmtNum(rt)} .rt</span>` : ""}
+          ${antt > 0 ? `<span class="pill antt">${fmtNum(antt)} .antt</span>` : ""}
+          ${state.group !== "category" ? `<span class="pill cat">${esc(catName)}</span>` : ""}
+        </div>
+        <div class="card-foot">
+          <span class="lic-badge">${esc(lic)}</span>
+          <span class="mono" title="Last pushed ${esc(p.pushed_at || "")}">${timeAgo(p.pushed_at)}</span>
+          <span class="foot-spacer"></span>
+          <span class="mono" title="Forks">${fmtNum(p.forks)} forks</span>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderTable(items) {
+    const sortInd = (k) => state.sort === k ? `<span class="sort-ind">▼</span>` : "";
+    const rows = items.map((p) => {
+      const catName = state.catMap.get(p.category)?.name || p.category;
+      return `
+        <tr data-id="${esc(p.id)}">
+          <td>
+            <div class="t-name">${esc(p.name)} ${p.official ? `<span class="official-tag">Official</span>` : ""}</div>
+            <div class="t-repo">${esc(p.repo)}</div>
+          </td>
+          <td class="t-desc" title="${esc(p.description)}">${esc(p.description)}</td>
+          <td><span class="pill cat">${esc(catName)}</span></td>
+          <td class="num">${p.files?.rt ? `<span class="pill rt">${fmtNum(p.files.rt)}</span>` : "—"}</td>
+          <td class="num">${p.files?.antt ? `<span class="pill antt">${fmtNum(p.files.antt)}</span>` : "—"}</td>
+          <td class="num">${fmtNum(p.stars)}</td>
+          <td><span class="lic-badge">${esc(p.license || "—")}</span></td>
+          <td class="num">${esc(timeAgo(p.pushed_at))}</td>
+        </tr>
+      `;
+    }).join("");
+
+    return `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="sortable" data-sort="name">Project${sortInd("name")}</th>
+              <th>Description</th>
+              <th>Category</th>
+              <th class="num sortable" data-sort="rt">.rt${sortInd("rt")}</th>
+              <th class="num sortable" data-sort="antt">.antt${sortInd("antt")}</th>
+              <th class="num sortable" data-sort="stars">★${sortInd("stars")}</th>
+              <th>License</th>
+              <th class="num sortable" data-sort="pushed">Updated${sortInd("pushed")}</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  function render() {
+    if (!state.data) return;
+    renderChips();
+    const filtered = sortProjects(filterProjects());
+    const total = state.projects.length;
+    const communityStars = filtered.filter((p) => !p.official).reduce((s, p) => s + (p.stars || 0), 0);
+
+    $("resultsSummary").innerHTML = filtered.length === total
+      ? `Showing all <strong>${total}</strong> projects`
+      : `Showing <strong>${filtered.length}</strong> of <strong>${total}</strong> projects`;
+
+    if (filtered.length === 0) {
+      $("content").innerHTML = `
+        <div class="state-box">
+          <h2>No matching projects</h2>
+          <p>Try clearing a filter or searching with broader keywords.</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="emptyReset">Reset filters</button>
+          </div>
+        </div>`;
+      $("emptyReset")?.addEventListener("click", resetFilters);
+      saveStateToUrl();
+      return;
+    }
+
+    const groups = groupProjects(filtered);
+    if (state.group === "none") {
+      $("content").innerHTML = state.view === "cards"
+        ? `<div class="grid">${filtered.map(renderCard).join("")}</div>`
+        : renderTable(filtered);
+    } else {
+      $("content").innerHTML = groups.map((g) => {
+        const gStars = g.items.filter((p) => !p.official).reduce((s, p) => s + (p.stars || 0), 0);
+        const body = state.view === "cards"
+          ? `<div class="grid">${g.items.map(renderCard).join("")}</div>`
+          : renderTable(g.items);
+        return `
+          <section class="group-section">
+            <div class="group-head">
+              <div>
+                <h2 class="group-title">${esc(g.label)}</h2>
+                ${g.desc ? `<p class="group-desc">${esc(g.desc)}</p>` : ""}
+              </div>
+              <span class="group-meta">${g.items.length} ${g.items.length === 1 ? "project" : "projects"}${gStars > 0 ? ` · ${fmtNum(gStars)} ★` : ""}</span>
+            </div>
+            ${body}
+          </section>
+        `;
+      }).join("");
+    }
+
+    // Bind card/row open handlers
+    document.querySelectorAll("[data-id]").forEach((el) => {
+      el.addEventListener("click", () => openDrawer(el.getAttribute("data-id")));
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openDrawer(el.getAttribute("data-id"));
+        }
+      });
+    });
+
+    // Bind sortable table headers
+    document.querySelectorAll("th.sortable").forEach((th) => {
+      th.addEventListener("click", () => {
+        state.sort = th.getAttribute("data-sort");
+        $("sortSelect").value = state.sort;
+        render();
+      });
+    });
+
+    void communityStars;
+    saveStateToUrl();
+  }
+
+  function resetFilters() {
+    state.search = "";
+    state.kindsSel.clear();
+    state.categoriesSel.clear();
+    state.licensesSel.clear();
+    state.catFilterQuery = "";
+    closeDropdowns();
+    $("searchInput").value = "";
+    $("searchClear").classList.add("hidden");
+    $("searchKbd").classList.remove("hidden");
+    render();
+  }
+
+  function openDrawer(id) {
+    const p = state.projects.find((x) => x.id === id);
+    if (!p) return;
+    state.activeId = id;
+    const catName = state.catMap.get(p.category)?.name || p.category;
+    const gh = safeUrl(p.url);
+    const hp = safeUrl(p.homepage);
+    const f = p.files || {};
+
+    $("dAvatar").innerHTML = avatarHtml(p.owner, 44);
+    $("dTitle").textContent = p.name;
+    $("dSub").textContent = p.repo + (p.official ? " · official" : "");
+
+    $("dBody").innerHTML = `
+      <div class="fact-grid">
+        <div class="fact"><span class="fact-lbl">Stars</span><span class="fact-val">${fmtNum(p.stars)}</span></div>
+        <div class="fact"><span class="fact-lbl">Forks</span><span class="fact-val">${fmtNum(p.forks)}</span></div>
+        <div class="fact"><span class="fact-lbl">.rt files</span><span class="fact-val">${fmtNum(f.rt || 0)}</span></div>
+        <div class="fact"><span class="fact-lbl">.antt files</span><span class="fact-val">${fmtNum(f.antt || 0)}</span></div>
+      </div>
+
+      <div class="d-section">
+        <div class="d-label">Description</div>
+        <p>${esc(p.description)}</p>
+      </div>
+
+      <div class="d-section">
+        <div class="d-label">Metadata</div>
+        <div class="meta-list">
+          <div class="meta-item"><span class="k">Category</span><span class="v">${esc(catName)}</span></div>
+          <div class="meta-item"><span class="k">Type</span><span class="v">${esc(kindLabel(kindKey(p)))}</span></div>
+          <div class="meta-item"><span class="k">License</span><span class="v">${esc(p.license || "Unknown")}</span></div>
+          <div class="meta-item"><span class="k">Open issues</span><span class="v">${fmtNum(p.open_issues || 0)}</span></div>
+          <div class="meta-item"><span class="k">Created</span><span class="v">${esc(fmtDate(p.created_at))}</span></div>
+          <div class="meta-item"><span class="k">Last pushed</span><span class="v">${esc(fmtDate(p.pushed_at))}</span></div>
+          <div class="meta-item"><span class="k">Total files</span><span class="v">${fmtNum(f.total || 0)}</span></div>
+          <div class="meta-item"><span class="k">Archived</span><span class="v">${p.archived ? "Yes" : "No"}</span></div>
+          ${f.rs ? `<div class="meta-item"><span class="k">.rs files</span><span class="v">${fmtNum(f.rs)}</span></div>` : ""}
+          ${f.lean ? `<div class="meta-item"><span class="k">.lean files</span><span class="v">${fmtNum(f.lean)}</span></div>` : ""}
+        </div>
+      </div>
+
+      ${(p.topics || []).length ? `
+      <div class="d-section">
+        <div class="d-label">GitHub Topics</div>
+        <div class="card-tags" style="margin-top:0">
+          ${p.topics.map((t) => `<span class="pill cat mono">${esc(t)}</span>`).join("")}
+        </div>
+      </div>` : ""}
+    `;
+
+    $("dFoot").innerHTML = `
+      ${gh ? `<a class="btn btn-primary" href="${esc(gh)}" target="_blank" rel="noopener noreferrer">Open on GitHub ↗</a>` : ""}
+      ${hp ? `<a class="btn btn-secondary" href="${esc(hp)}" target="_blank" rel="noopener noreferrer">Homepage ↗</a>` : ""}
+      <button type="button" class="btn btn-secondary" id="copyRepoBtn">Copy repo URL</button>
+    `;
+    $("copyRepoBtn")?.addEventListener("click", async () => {
+      if (!gh) return;
+      try {
+        await navigator.clipboard.writeText(gh);
+        $("copyRepoBtn").textContent = "Copied ✓";
+        setTimeout(() => { if ($("copyRepoBtn")) $("copyRepoBtn").textContent = "Copy repo URL"; }, 1400);
+      } catch (_) {}
+    });
+
+    $("drawerBackdrop").classList.add("open");
+    $("drawerBackdrop").setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeDrawer() {
+    state.activeId = null;
+    $("drawerBackdrop").classList.remove("open");
+    $("drawerBackdrop").setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  function bindEvents() {
+    $("themeBtn").addEventListener("click", toggleTheme);
+
+    $("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      const has = state.search.length > 0;
+      $("searchClear").classList.toggle("hidden", !has);
+      $("searchKbd").classList.toggle("hidden", has);
+      render();
+    });
+
+    $("searchClear").addEventListener("click", () => {
+      state.search = "";
+      $("searchInput").value = "";
+      $("searchClear").classList.add("hidden");
+      $("searchKbd").classList.remove("hidden");
+      $("searchInput").focus();
+      render();
+    });
+
+    $("groupSelect").addEventListener("change", (e) => { state.group = e.target.value; render(); });
+    $("sortSelect").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+    $("viewCards").addEventListener("click", () => { state.view = "cards"; syncViewButtons(); render(); });
+    $("viewTable").addEventListener("click", () => { state.view = "table"; syncViewButtons(); render(); });
+
+    $("filterToggle").addEventListener("click", () => {
+      state.filtersOpen = !state.filtersOpen;
+      if (!state.filtersOpen) closeDropdowns();
+      $("toolbar").classList.toggle("collapsed", !state.filtersOpen);
+      $("filterToggle").setAttribute("aria-expanded", String(state.filtersOpen));
+    });
+
+    $("resetBtn").addEventListener("click", resetFilters);
+    $("drawerResetBtn").addEventListener("click", () => {
+      state.kindsSel.clear();
+      state.categoriesSel.clear();
+      state.licensesSel.clear();
+      state.catFilterQuery = "";
+      closeDropdowns();
+      render();
+    });
+
+    const getSet = (key) => {
+      if (key === "kind") return state.kindsSel;
+      if (key === "cat") return state.categoriesSel;
+      return state.licensesSel;
+    };
+
+    const getAllValues = (key) => {
+      if (key === "kind") return ["both", "rattle-only", "antt-only"];
+      if (key === "cat") return state.categories.map((c) => c.id);
+      return [...new Set(state.projects.map((p) => p.license || "Unknown"))];
+    };
+
+    document.querySelector(".filter-rows").addEventListener("click", (e) => {
+      const toggle = e.target.closest("[data-ms-toggle]");
+      if (toggle) {
+        e.stopPropagation();
+        const key = toggle.getAttribute("data-ms-toggle");
+        state.openDropdown = state.openDropdown === key ? null : key;
+        renderChips();
+        return;
+      }
+      const allBtn = e.target.closest("[data-ms-all]");
+      if (allBtn) {
+        e.stopPropagation();
+        const key = allBtn.getAttribute("data-ms-all");
+        const set = getSet(key);
+        for (const v of getAllValues(key)) set.add(v);
+        render();
+        return;
+      }
+      const clearBtn = e.target.closest("[data-ms-clear]");
+      if (clearBtn) {
+        e.stopPropagation();
+        const key = clearBtn.getAttribute("data-ms-clear");
+        getSet(key).clear();
+        render();
+        return;
+      }
+      if (e.target.closest(".ms-menu")) {
+        e.stopPropagation();
+      }
+    });
+
+    document.querySelector(".filter-rows").addEventListener("change", (e) => {
+      const cb = e.target.closest('input[type="checkbox"]');
+      if (!cb) return;
+      const wrap = cb.closest("[data-ms]");
+      if (!wrap) return;
+      const set = getSet(wrap.getAttribute("data-ms"));
+      if (cb.checked) set.add(cb.value);
+      else set.delete(cb.value);
+      render();
+    });
+
+    document.querySelector(".filter-rows").addEventListener("input", (e) => {
+      const inp = e.target.closest("[data-ms-search]");
+      if (!inp) return;
+      const key = inp.getAttribute("data-ms-search");
+      if (key === "cat") {
+        state.catFilterQuery = inp.value;
+        $("msCat").dataset.focusSearch = "1";
+        renderChips();
+      }
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!state.openDropdown) return;
+      const inside = e.composedPath().some((el) => el && el.classList && el.classList.contains("ms-wrap"));
+      if (!inside) closeDropdowns();
+    });
+
+    $("drawerClose").addEventListener("click", closeDrawer);
+    $("drawerBackdrop").addEventListener("click", (e) => {
+      if (e.target === $("drawerBackdrop")) closeDrawer();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        if (state.activeId) closeDrawer();
+        else if (state.openDropdown) closeDropdowns();
+        else if (document.activeElement === $("searchInput") && state.search) {
+          state.search = "";
+          $("searchInput").value = "";
+          $("searchClear").classList.add("hidden");
+          $("searchKbd").classList.remove("hidden");
+          render();
+        }
+      } else if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const tag = (document.activeElement?.tagName || "").toLowerCase();
+        if (tag !== "input" && tag !== "textarea" && tag !== "select") {
+          e.preventDefault();
+          $("searchInput").focus();
+        }
+      }
+    });
+  }
+
+  async function loadData() {
+    $("statusDot").className = "status-dot loading";
+    $("statusText").textContent = "Loading…";
+    try {
+      const res = await fetch(DATA_URL, { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (!Array.isArray(data.projects) || !Array.isArray(data.categories)) {
+        throw new Error("Invalid projects.json structure");
+      }
+      state.data = data;
+      state.projects = data.projects;
+      state.categories = data.categories;
+      state.catMap = new Map(data.categories.map((c) => [c.id, c]));
+
+      // Populate hero / metrics / disclaimer
+      const bothCount = state.projects.filter((p) => p.kinds.includes("rattle") && p.kinds.includes("antt")).length;
+      const communityStars = state.projects.filter((p) => !p.official).reduce((s, p) => s + (p.stars || 0), 0);
+      $("mTotal").textContent = String(state.projects.length);
+      $("mBoth").textContent = String(bothCount);
+      $("mCats").textContent = String(state.categories.length);
+      $("mStars").textContent = fmtNum(communityStars);
+
+      if (data.disclaimer) {
+        $("disclaimerText").textContent = data.disclaimer;
+        $("disclaimerBox").classList.remove("hidden");
+      }
+      if (data.updated_at) {
+        $("updatedAt").textContent = "Updated " + fmtDate(data.updated_at);
+      }
+
+      $("statusDot").className = "status-dot";
+      $("statusText").textContent = `${state.projects.length} live`;
+      render();
+    } catch (err) {
+      $("statusDot").className = "status-dot error";
+      $("statusText").textContent = "Load failed";
+      $("resultsSummary").textContent = "Could not load projects.json";
+      $("content").innerHTML = `
+        <div class="state-box">
+          <h2>Couldn't load <code>projects.json</code></h2>
+          <p>${esc(err.message)}. The data is fetched from GitHub (<code>main</code> branch of <code>freakynit/awesome-rattle</code>).</p>
+          <p>Make sure the repo is public, <code>projects.json</code> is committed and pushed to <code>main</code>, and your network can reach <code>raw.githubusercontent.com</code>.</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="retryBtn">Retry</button>
+          </div>
+        </div>
+      `;
+      $("retryBtn")?.addEventListener("click", loadData);
+    }
+  }
+
+  syncThemeIcon();
+  loadStateFromUrl();
+  if (state.search) {
+    $("searchClear").classList.remove("hidden");
+    $("searchKbd").classList.add("hidden");
+  }
+  bindEvents();
+  loadData();
+})();
+</script>
+</body>
+</html>

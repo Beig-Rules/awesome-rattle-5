@@ -4,6 +4,10 @@ A curated list of open-source projects written in [**Rattle**](https://github.co
 
 > **Disclaimer:** Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.
 
+Machine-readable data for this list lives in [`projects.json`](projects.json) (source of truth for README and website).
+
+Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/)
+
 ## Contents
 
 - [Official](#official)
@@ -84,6 +88,7 @@ A curated list of open-source projects written in [**Rattle**](https://github.co
 - [gjc-rattle](https://github.com/yazzang-homelab/gjc-rattle) - Formally verified AVX2 SIMD hot paths for `gajae-code`, benchmarked against Bun/TS and Rust.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - Erlang/OTP core runtime and behaviours modelled and proved in AnTT.
 - [ratterm](https://github.com/KakiGit/ratterm) - `crossterm`-style terminal I/O library for Rattle.
+- [rattle-args](https://github.com/freakynit/rattle-args) - A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Formally verified Korean (Hangul) utilities ported from `toss/es-hangul`.
 - [rattle-tckn-iban](https://github.com/berkayvuran/rattle-tckn-iban) - Turkish ID (TC Kimlik No) and IBAN validators with machine-checked proofs.
 - [rattle-wasm-runtime](https://github.com/saggl/rattle-wasm-runtime) - WebAssembly 1.0 decoder in Rattle with AnTT proofs.
