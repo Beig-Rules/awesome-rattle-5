@@ -129,7 +129,7 @@ Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtur
 
 Repositories with real `.rt` and/or `.antt` source programs:
 
-- [awesome-rattle](https://github.com/Beig-Rules/awesome-rattle) - A-to-Z guide to Rattle contracts and AnTT proofs (English + Persian) with four contract crates (`.rt`/`.antt`: saturating add, binary search, Persian digits, Jalali leap year); examples uncompiled — bootstrap needs 32 GiB RAM.
+- [awesome-rattle](https://github.com/Beig-Rules/awesome-rattle) - A-to-Z guide to Rattle contracts and AnTT proofs (English + Persian) with four contract crates (`.rt`/`.antt`: saturating add, binary search, Persian digits, Jalali leap year); examples compiled and proved via rattleup — bootstrap needs 32 GiB RAM.
 - [rattle-bench](https://github.com/CS21B043/rattle-bench) - Reproducible benchmarks comparing Rattle against C, Rust, Java, and Python.
 - [Rattle-Book](https://github.com/lordxmen2k/Rattle-Book) - *Rattle: A Beginner's Book of Proofs* with hundreds of companion `.rt` and `.antt` examples.
 - [rattle-lab](https://github.com/modimorph/rattle-lab) - Measured Rattle inference kernels and reproducible CPU experiments.
