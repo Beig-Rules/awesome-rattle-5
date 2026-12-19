@@ -2562,6 +2562,41 @@
         "lean": 0,
         "total": 263
       }
+    },
+    {
+      "id": "Beig-Rules/awesome-rattle",
+      "name": "awesome-rattle",
+      "owner": "Beig-Rules",
+      "repo": "Beig-Rules/awesome-rattle",
+      "url": "https://github.com/Beig-Rules/awesome-rattle",
+      "homepage": "https://beig-rules.github.io/awesome-rattle/",
+      "category": "exercises-books-benchmarks",
+      "description": "A-to-Z guide to Rattle contracts and AnTT proofs (English + Persian) with four contract crates; examples uncompiled.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "rattle",
+        "antt",
+        "formal-verification",
+        "persian"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T00:00:00Z",
+      "pushed_at": "2026-12-19T00:00:00Z",
+      "files": {
+        "rt": 4,
+        "antt": 9,
+        "rs": 0,
+        "lean": 0,
+        "total": 49
+      }
     }
   ]
 }
