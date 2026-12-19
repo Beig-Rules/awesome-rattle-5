@@ -2571,7 +2571,7 @@
       "url": "https://github.com/Beig-Rules/awesome-rattle",
       "homepage": "https://beig-rules.github.io/awesome-rattle/",
       "category": "exercises-books-benchmarks",
-      "description": "A-to-Z guide to Rattle contracts and AnTT proofs (English + Persian) with four contract crates; examples uncompiled.",
+      "description": "A-to-Z guide to Rattle contracts and AnTT proofs (English + Persian) with four contract crates; examples compiled and proved via rattleup.",
       "kinds": [
         "rattle",
         "antt"
